@@ -10,7 +10,8 @@ A value to indicate whether to encode special characters when converting Json to
 ### WriteArrayAttribute
 A value to indicate whether to write the Json.NET array attribute. This attribute helps preserve arrays when converting the written Xml back to Json.
 ### ChangeFileExtension
-A Boolean which, if true, will append `.xml` to the name of the output document.
+A Boolean which, if true, will append `.xml` to the name of the output document.  The default value is `true`.
+
 
 ## See Also
 * [[XmlToJson]]
