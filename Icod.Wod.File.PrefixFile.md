@@ -5,5 +5,5 @@ The PrefixFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]]
 The string to prefix each line (or record) of the specified file(s).
 
 ## See Also
-* [[SuffixFile]]
+* [[Icod.Wod.File.SuffixFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
