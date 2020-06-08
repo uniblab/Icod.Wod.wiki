@@ -6,5 +6,5 @@ The number of lines of interest.  If this value is positive, then only the last 
 
 
 ## See Also
-* [[HeadFile]]
+* [[Icod.Wod.File.HeadFile]]
 * [[Icod.Wod.File.CountBinaryFileOperationBase]]
