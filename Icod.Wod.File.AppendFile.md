@@ -6,4 +6,4 @@ A Boolean that indicates if the source file should be deleted after being append
 
 ## See Also
 * [[Icod.Wod.File.BinaryFileOperationBase]]
-* [[CopyFile]]
+* [[Icod.Wod.File.CopyFile]]
