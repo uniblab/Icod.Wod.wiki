@@ -25,7 +25,7 @@ The Password credential when accessing ftp/ftps/sftp/http/https resources.  This
 A Boolean indicating if, when accessing resources via Ftp or Ftps, if the PASV mode should be engaged.
 
 ## SshKeyFile
-A file containing an Ssh key.
+An [[Icod.Wod.File.SshKeyFileDescriptor]] implementation specifying the Ssh key to use.
 
 # See Also
 * [[Icod.Wod.File.FileDescriptor]]
