@@ -1,0 +1,1 @@
+DeleteFile is a concrete implementation of the [[Icod.Wod.File.FileOperationBase]] class, containing logic to delete a file via the appropriate [[Icod.Wod.File.FileHandlerBase]].
