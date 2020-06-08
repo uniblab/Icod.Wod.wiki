@@ -5,5 +5,5 @@ The SuffixFile class implements of the Icod.Wod.File.BinaryFileOperationBase abs
 The string to suffix each line (or record) of the specified file(s).
 
 ## See Also
-* [[PrefixFile]]
+* [[Icod.Wod.File.PrefixFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
