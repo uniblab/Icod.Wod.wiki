@@ -1,4 +1,4 @@
-The XmlTransformFile class implements of the Icod.Wod.File.BinaryFileOperationBase abstract class, containing logic to translate the specified Xml file(s) via the specified Xslt files to the Destination.
+The XmlTransformFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to translate the specified Xml file(s) via the specified Xslt files to the Destination.
 
 ## Properties
 ### XsltFile
