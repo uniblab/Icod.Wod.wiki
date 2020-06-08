@@ -1,4 +1,4 @@
-The RebaseFile class implements of the Icod.Wod.File.BinaryFileOperationBase abstract class, containing logic to read the specified text file(s) in one code-page and write them to Destination in another code-page.
+The RebaseFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to read the specified text file(s) in one code-page and write them to Destination in another code-page.
 
 ## Properties
 ### OutputCodePage
