@@ -9,5 +9,5 @@ A value defined by the System.IO.Compression.CompressionMode enumeration indicat
 
 ## See Also
 * [[Icod.Wod.File.BinaryFileOperationBase]]
-* [[GzipFile]]
+* [[Icod.Wod.File.GzipFile]]
 * https://tools.ietf.org/html/rfc1951
