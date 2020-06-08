@@ -2,4 +2,5 @@ The TouchFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstra
 
 ## See Also
 * [[Icod.Wod.File.ExistsFile]]
+* [[Icod.Wod.File.TouchZip]]
 * [[Icod.Wod.File.FileOperationBase]]
