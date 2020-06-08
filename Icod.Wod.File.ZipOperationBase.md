@@ -11,10 +11,10 @@ An array of one or more [[Icod.Wod.File.FileDescriptor]] instances.
 
 
 ## See Also
-* [[AddZip]]
-* [[MkZip]]
-* [[RmZip]]
-* [[TouchZip]]
+* [[Icod.Wod.File.AddZip]]
+* [[Icod.Wod.File.MkZip]]
+* [[Icod.Wod.File.RmZip]]
+* [[Icod.Wod.File.TouchZip]]
 * [[Icod.Wod.File.BinaryZipOperationBase]]
 * [[Icod.Wod.File.FileOperationBase]]
 * [[Icod.Wod.File.FileDescriptor]]
