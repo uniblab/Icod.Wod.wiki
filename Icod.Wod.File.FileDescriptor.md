@@ -14,3 +14,4 @@ Used to create/retrieve the full pathname when outputting files.
 ## See Also
 * [[Icod.Wod.File.FileBase]]
 * [[Icod.Wod.File.SshKeyFileDescriptor]]
+* [[Icod.Wod.File.FileHandlerBase]]
