@@ -14,6 +14,6 @@ A Boolean which, if true, will append `.xml` to the name of the output document.
 
 
 ## See Also
-* [[XmlToJson]]
-* [[XmlTransformFile]]
+* [[Icod.Wod.File.XmlToJson]]
+* [[Icod.Wod.File.XmlTransformFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
