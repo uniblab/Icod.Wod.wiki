@@ -2,10 +2,19 @@ The ZipOperationBase abstract class implements the [[Icod.Wod.File.FileOperation
 
 Fundamentally a Zip archive is similar to a hybrid between a file and a directory, in that one can work with the archive itself as an atomic file, but one can also add or remove files to and from it.
 
-See Also
+## Properties
+### TruncateEntryName
+A Boolean indicating if the directory name should be included with the file when it is added to the Zip archive.  If `true`, directory information is removed from the filename when it is removed or listed from the Zip archive.
+
+### Source
+An array of one or more [[Icod.Wod.File.FileDescriptor]] instances.
+
+
+## See Also
 * [[AddZip]]
 * [[MkZip]]
 * [[RmZip]]
 * [[TouchZip]]
 * [[Icod.Wod.File.BinaryZipOperationBase]]
 * [[Icod.Wod.File.FileOperationBase]]
+* [[Icod.Wod.File.FileDescriptor]]
