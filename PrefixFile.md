@@ -1,4 +1,4 @@
-The PrefixFile class implements of the Icod.Wod.File.BinaryFileOperationBase abstract class, containing logic to begin each line (or record) of the specified text file(s) with a specific string.
+The PrefixFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to begin each line (or record) of the specified text file(s) with a specific string.
 
 ## Properties
 ### Prefix
