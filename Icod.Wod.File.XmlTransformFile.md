@@ -5,7 +5,7 @@ The XmlTransformFile class implements of the [[Icod.Wod.File.BinaryFileOperation
 A [[Icod.Wod.File.FileDescriptor]] describing the Xslt file to use when applying the transformation.
 
 ## See Also
-* [[JsonToXml]]
-* [[XmlToJson]]
+* [[Icod.Wod.File.JsonToXml]]
+* [[Icod.Wod.File.XmlToJson]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
 * [[Icod.Wod.File.FileDescriptor]]
