@@ -5,4 +5,5 @@ The TouchZip class implements the [[Icod.Wod.File.ZipOperationBase]] class to ob
 * [[Icod.Wod.File.FromZip]]
 * [[Icod.Wod.File.ListZip]]
 * [[Icod.Wod.File.TouchFile]]
+* [[Icod.Wod.File.ExistsFile]]
 * [[Icod.Wod.File.ZipOperationBase]]
