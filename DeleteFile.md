@@ -1,1 +1,1 @@
-DeleteFile implements of the [[Icod.Wod.File.FileOperationBase]] class, containing logic to delete a file via the appropriate [[Icod.Wod.File.FileHandlerBase]].
+DeleteFile implements of the [[Icod.Wod.File.FileOperationBase]] abstract class, containing logic to delete a file via the appropriate [[Icod.Wod.File.FileHandlerBase]].
