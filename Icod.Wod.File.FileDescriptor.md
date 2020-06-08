@@ -1,4 +1,4 @@
-The FileDescriptor abstract class implements the [[Icod.Wod.File.IFile]] interface and offers fundamental helper-operations for the successor implementations.
+The FileDescriptor class implements the [[Icod.Wod.File.IFile]] interface and offers fundamental helper-operations for the successor implementations.
 
 ## Methods
 ### GetFileHandler
