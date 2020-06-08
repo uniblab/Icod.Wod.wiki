@@ -1,74 +1,72 @@
-The Work on Demand framework supports a great many file operations.  Not all operations are supported by all file systems or transports.
-
 ## [[Icod.Wod.File.FileOperationBase]] operations
-### [[DeleteFile]]
+### [[Icod.Wod.File.DeleteFile]]
 Attempts to delete the specified file(s).
-### [[ExecuteFile]]
+### [[Icod.Wod.File.ExecuteFile]]
 Attempts to execute the specified file, blocking until completion.
-### [[ExistsFile]]
+### [[Icod.Wod.File.ExistsFile]]
 Performs tasks conditional if one or more of the specified file(s) exist.
-### [[MkDir]]
+### [[Icod.Wod.File.MkDir]]
 Attempts to create a directory.
-### [[RmDir]]
+### [[Icod.Wod.File.RmDir]]
 Attempts to remove a directory.
-### [[TouchFile]]
+### [[Icod.Wod.File.TouchFile]]
 Creates the specified file if it does not exist; otherwise it opens it for writing and then closes it after writing zero bytes, leaving the file size unchanged but updating (if tracked by the target system) the last access and last write times.
 
 
 ## [[Icod.Wod.File.BinaryFileOperationBase]] operations
-### [[AppendFile]]
+### [[Icod.Wod.File.AppendFile]]
 Attempts to append a file to the end of another.
-### [[CopyFile]]
+### [[Icod.Wod.File.CopyFile]]
 Attempts to copy the specified file(s) from one location to another.
-### [[DeflateFile]]
+### [[Icod.Wod.File.DeflateFile]]
 Uses the deflate algorithm to either compress or decompress the specified file(s).
-### [[GzipFile]]
+### [[Icod.Wod.File.GzipFile]]
 Uses the gzip algorithm to either compress or decompress the specified file(s).
-### [[JsonToXml]]
+### [[Icod.Wod.File.JsonToXml]]
 Converts a Json file to an Xml file.
-### [[PrefixFile]]
+### [[Icod.Wod.File.PrefixFile]]
 Prepends each line (or record) with specified text.
-### [[PruneFile]]
+### [[Icod.Wod.File.PruneFile]]
 Strips lines from the specified file(s) if completely empty.
-### [[RebaseFile]]
+### [[Icod.Wod.File.RebaseFile]]
 Converts the specified file(s) from one code page to another.
-### [[RenameFile]]
+### [[Icod.Wod.File.RenameFile]]
 Attempts to change the name of a file.
-### [[XmlToJson]]
+### [[Icod.Wod.File.XmlToJson]]
 Converts an Xml file to a Json file.
-### [[XmlTransformFile]]
+### [[Icod.Wod.File.XmlTransformFile]]
 Transform the specified Xml file(s) by applying an Xsl (Xml Style sheet).
 
 
 ## [[Icod.Wod.File.FileOrDirectoryListerBase]] operations
-### [[List]]
+### [[Icod.Wod.File.List]]
 Lists the file and subdirectory entries of the specified directory in a specified output file.
-### [[ListDirectory]]
+### [[Icod.Wod.File.ListDirectory]]
 Lists the directory entries of the specified directory in a specified output file.
-### [[ListFile]]
+### [[Icod.Wod.File.ListFile]]
 Lists the file entries of the specified directory in a specified output file.
 
 
-## [[Icod.Wod.File.CountBinaryFileOperationBase]] operation
-### [[HeadFile]]
+## [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
+### [[Icod.Wod.File.HeadFile]]
 Writes the beginning portion of the specified file(s) to specified output file(s).
-### [[TailFile]]
+### [[Icod.Wod.File.TailFile]]
 Writes the ending portion of the specified file(s) to specified output file(s).
 
 
-## [[Icod.Wod.File.ZipOperationBase]]
-### [[AddZip]]
+## [[Icod.Wod.File.ZipOperationBase]] operations
+### [[Icod.Wod.File.AddZip]]
 Appends the specified file(s) to an existing Zip archive.
-### [[MkZip]]
+### [[Icod.Wod.File.MkZip]]
 Creates a Zip archive and attaches any specified files.
-### [[RmZip]]
+### [[Icod.Wod.File.RmZip]]
 Removes the specified file(s) from the Zip archive.
-### [[TouchZip]]
+### [[Icod.Wod.File.TouchZip]]
 Creates the specified Zip file if it does not exist; otherwise it opens it for writing and then closes it after writing zero bytes, leaving the file size unchanged but updating (if tracked by the target system) the last access and last write times.
 
 
-## [[Icod.Wod.File.BinaryZipOperationBase]]
-### [[ListZip]]
+## [[Icod.Wod.File.BinaryZipOperationBase]] operations
+### [[Icod.Wod.File.ListZip]]
 Lists the contents of a Zip archive to another file, much like a directory listing.
-### [[FromZip]]
+### [[Icod.Wod.File.FromZip]]
 Extracts specified files from a Zip archive.
