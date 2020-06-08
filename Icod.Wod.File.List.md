@@ -2,6 +2,6 @@ The List class implements the [[Icod.Wod.File.FileOrDirectoryListerBase]] class 
 
 
 ## See Also
-* [[ListFile]]
-* [[ListDirectory]]
+* [[Icod.Wod.File.ListFile]]
+* [[Icod.Wod.File.ListDirectory]]
 * [[Icod.Wod.File.FileOrDirectoryListerBase]]
