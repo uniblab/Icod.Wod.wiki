@@ -1,4 +1,4 @@
-The PruneFile class implements of the Icod.Wod.File.BinaryFileOperationBase abstract class, containing logic which copies all lines (or records) of the specified text file(s) to Destination, omitting any empty lines (or records).
+The PruneFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic which copies all lines (or records) of the specified text file(s) to Destination, omitting any empty lines (or records).
 
 ## Properties
 ### TrimLines
