@@ -5,6 +5,6 @@ The JsonToXml class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] 
 A Boolean which, if true, will append `.json` to the name of the output document.  The default value is `true`.
 
 ## See Also
-* [[JsonToXml]]
-* [[XmlTransformFile]]
+* [[Icod.Wod.File.JsonToXml]]
+* [[Icod.Wod.File.XmlTransformFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
