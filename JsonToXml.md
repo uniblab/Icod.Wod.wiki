@@ -1,4 +1,4 @@
-The JsonToXml class implements of the Icod.Wod.File.BinaryFileOperationBase abstract class, containing logic to translate the specified Json file(s) as Xml files to the Destination.
+The JsonToXml class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to translate the specified Json file(s) as Xml files to the Destination.
 
 ## Properties
 ### RootElementName
