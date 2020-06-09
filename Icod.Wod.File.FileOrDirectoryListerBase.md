@@ -9,8 +9,9 @@ A Boolean indicating if the full pathname or only the name should be recorded in
 
 
 ## See Also
-* [[List]]
-* [[ListFile]]
-* [[ListDirectory]]
+* [[Icod.Wod.File.List]]
+* [[Icod.Wod.File.ListFile]]
+* [[Icod.Wod.File.ListDirectory]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of File Operations]]
 * https://tools.ietf.org/html/rfc4180
