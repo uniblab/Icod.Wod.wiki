@@ -2,5 +2,6 @@ The DeleteFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstr
 
 ## See Also
 * [[Icod.Wod.File.RmDir]]
+* [[Icod.Wod.File.RmZip]]
 * [[Icod.Wod.File.RenameFile]]
 * [[Icod.Wod.File.FileOperationBase]]
