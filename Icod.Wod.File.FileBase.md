@@ -18,5 +18,6 @@ A String indicating how records are terminated in text-based data files.  The de
 Returns the System.Text.Encoding to be used when working with the files described by this instance.
 
 ## See Also
+* [[Icod.Wod.File.FileOperationBase]]
 * [[Icod.Wod.File.FileDescriptor]]
 * http://www.catb.org/jargon/html/U/Unix-brain-damage.html
