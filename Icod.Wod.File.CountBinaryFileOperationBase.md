@@ -9,3 +9,4 @@ The number of lines of interest.  This value may be positive or negative.
 * [[Icod.Wod.File.HeadFile]]
 * [[Icod.Wod.File.TailFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of File Operations]]
