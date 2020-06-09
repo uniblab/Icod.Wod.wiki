@@ -6,6 +6,6 @@ The number of lines of interest.  This value may be positive or negative.
 
 
 ## See Also
-* [[HeadFile]]
-* [[TailFile]]
+* [[Icod.Wod.File.HeadFile]]
+* [[Icod.Wod.File.TailFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
