@@ -18,3 +18,4 @@ An array of one or more [[Icod.Wod.File.FileDescriptor]] instances.
 * [[Icod.Wod.File.BinaryZipOperationBase]]
 * [[Icod.Wod.File.FileOperationBase]]
 * [[Icod.Wod.File.FileDescriptor]]
+* [[List of File Operations]]
