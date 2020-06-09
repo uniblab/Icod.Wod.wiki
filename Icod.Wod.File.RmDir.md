@@ -3,4 +3,5 @@ The RmDir class implements of the [[Icod.Wod.File.FileOperationBase]] abstract c
 ## See Also
 * [[Icod.Wod.File.MkDir]]
 * [[Icod.Wod.File.DeleteFile]]
+* [[Icod.Wod.File.RmZip]]
 * [[Icod.Wod.File.FileOperationBase]]
