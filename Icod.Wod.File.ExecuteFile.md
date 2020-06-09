@@ -12,3 +12,7 @@ An Int32 value which the process will report upon termination if it successfully
 
 ### RequireSuccessExitCode
 A Boolean which, if `true`, will cause the task to throw an Exception if the exit code does not match the aforementioned SuccessExitCode.  If `false` then no such Exception is thrown.
+
+## See Also
+* [[Icod.Wod.File.FileOperationBase]]
+* [[List of File Operations]]
