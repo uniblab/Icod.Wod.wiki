@@ -20,3 +20,4 @@ An [[Icod.Wod.File.FileDescriptor]] specifying the destination of output file(s)
 * [[Icod.Wod.File.FileOrDirectoryListerBase]]
 * [[Icod.Wod.File.CountBinaryFileOperationBase]]
 * [[Icod.Wod.File.FileOperationBase]]
+* [[List of File Operations]]
