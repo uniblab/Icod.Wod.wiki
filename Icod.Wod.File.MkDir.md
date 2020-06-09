@@ -2,4 +2,6 @@ The MkDir class implements of the [[Icod.Wod.File.FileOperationBase]] abstract c
 
 ## See Also
 * [[Icod.Wod.File.RmDir]]
+* [[Icod.Wod.File.MkZip]]
 * [[Icod.Wod.File.FileOperationBase]]
+* [[List of File Operations]]
