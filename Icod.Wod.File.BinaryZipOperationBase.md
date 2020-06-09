@@ -5,7 +5,7 @@ Similar to the [[Icod.Wod.File.BinaryFileOperationBase]], the BinaryZipOperation
 A [[Icod.Wod.File.FileDescriptor]] instance.
 
 ## See Also
-* [[FromZip]]
-* [[ListZip]]
+* [[Icod.Wod.File.FromZip]]
+* [[Icod.Wod.File.ListZip]]
 * [[Icod.Wod.File.ZipOperationBase]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
