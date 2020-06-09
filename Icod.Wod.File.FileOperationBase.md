@@ -11,3 +11,4 @@ The FileOperationBase abstract class serves as the parent of most file operation
 * [[Icod.Wod.File.ZipOperationBase]]
 * [[Icod.Wod.File.FileBase]]
 * [[Icod.Wod.IStep]]
+* [[List of File Operations]]
