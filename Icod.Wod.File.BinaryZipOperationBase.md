@@ -9,3 +9,4 @@ A [[Icod.Wod.File.FileDescriptor]] instance.
 * [[Icod.Wod.File.ListZip]]
 * [[Icod.Wod.File.ZipOperationBase]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of File Operations]]
