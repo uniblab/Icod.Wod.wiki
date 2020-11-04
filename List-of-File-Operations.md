@@ -1,6 +1,4 @@
 ## [[Icod.Wod.File.FileOperationBase]] operations
-### [[Icod.Wod.File.ChopFile]]
-Rewrite the specified file(s) but skipping over the specified number of lines at the beginning or the end of the file.
 ### [[Icod.Wod.File.DeleteFile]]
 Attempts to delete the specified file(s).
 ### [[Icod.Wod.File.ExecuteFile]]
@@ -20,10 +18,6 @@ Creates the specified file if it does not exist; otherwise it opens it for writi
 Attempts to append a file to the end of another.
 ### [[Icod.Wod.File.CopyFile]]
 Attempts to copy the specified file(s) from one location to another.
-### [[Icod.Wod.File.DeflateFile]]
-Uses the deflate algorithm to either compress or decompress the specified file(s).
-### [[Icod.Wod.File.GzipFile]]
-Uses the gzip algorithm to either compress or decompress the specified file(s).
 ### [[Icod.Wod.File.JsonToXml]]
 Converts a Json file to an Xml file.
 ### [[Icod.Wod.File.PrefixFile]]
@@ -34,10 +28,26 @@ Strips lines from the specified file(s) if completely empty.
 Converts the specified file(s) from one code page to another.
 ### [[Icod.Wod.File.RenameFile]]
 Attempts to change the name of a file.
+### [[Icod.Wod.File.SuffixFile]]
+Appends each line (or record) with specified text.
 ### [[Icod.Wod.File.XmlToJson]]
 Converts an Xml file to a Json file.
 ### [[Icod.Wod.File.XmlTransformFile]]
 Transform the specified Xml file(s) by applying an Xsl (Xml Style sheet).
+
+
+## [[Icod.Wod.File.BinaryCompressedFileOperationBase]]
+### [[Icod.Wod.File.DeflateFile]]
+Uses the deflate algorithm to either compress or decompress the specified file(s).
+### [[Icod.Wod.File.GzipFile]]
+Uses the gzip algorithm to either compress or decompress the specified file(s).
+
+
+## [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
+### [[Icod.Wod.File.HeadFile]]
+Writes the beginning portion of the specified file(s) to specified output file(s).
+### [[Icod.Wod.File.TailFile]]
+Writes the ending portion of the specified file(s) to specified output file(s).
 
 
 ## [[Icod.Wod.File.FileOrDirectoryListerBase]] operations
@@ -47,13 +57,6 @@ Lists the file and subdirectory entries of the specified directory in a specifie
 Lists the directory entries of the specified directory in a specified output file.
 ### [[Icod.Wod.File.ListFile]]
 Lists the file entries of the specified directory in a specified output file.
-
-
-## [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
-### [[Icod.Wod.File.HeadFile]]
-Writes the beginning portion of the specified file(s) to specified output file(s).
-### [[Icod.Wod.File.TailFile]]
-Writes the ending portion of the specified file(s) to specified output file(s).
 
 
 ## [[Icod.Wod.File.ZipOperationBase]] operations
