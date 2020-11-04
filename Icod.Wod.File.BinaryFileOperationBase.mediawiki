@@ -3,8 +3,9 @@ The BinaryFileOperationBase abstract class defines binary file operations; that 
 == Inheritance ==
 * Icod.Wod.File.BinaryFileOperationBase
 ** [[Icod.Wod.File.FileOperationBase]]
-*** [[Icod.Wod.File.FileDescriptor]]
-**** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.File.FileBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IFile]]
 *** [[Icod.Wod.IStep]]
 
 == Properties ==
