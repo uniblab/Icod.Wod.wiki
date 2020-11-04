@@ -1,4 +1,4 @@
-Implements the [[Icod.Wod.File.RemoteFileHandlerBase]] class to perform operations over the Ftp and Ftps protocols.  Both explicit and implicit Ftps behaviour is supported.
+Implements the [[Icod.Wod.File.RemoteFileHandlerBase]] class to perform operations over the Ftp and Ftps protocols.  Both explicit and implicit Ftps behaviour is supported.  The [[Icod.Wod.File.ExecuteFile]] may not be invoked.
 
 == Inheritance ==
 * Icod.Wod.File.FtpFileHandler
