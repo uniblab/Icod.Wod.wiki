@@ -1,6 +1,13 @@
 The MkDir class implements of the [[Icod.Wod.File.FileOperationBase]] abstract class, containing logic to create a directory via the appropriate [[Icod.Wod.File.FileHandlerBase]].
 
-## See Also
+== Inheritance ==
+* Icod.Wod.File.MkDir
+** [[Icod.Wod.File.FileOperationBase]]
+*** [[Icod.Wod.File.FileDescriptor]]
+**** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.File.IStep]]
+
+== See Also ==
 * [[Icod.Wod.File.RmDir]]
 * [[Icod.Wod.File.MkZip]]
 * [[Icod.Wod.File.FileOperationBase]]
