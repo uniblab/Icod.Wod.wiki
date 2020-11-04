@@ -25,6 +25,8 @@ A [[Icod.Wod.SalesForce.Bulk.Wait]] value which controls the waiting/sleeping/po
 
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.BulkAggregateOperation]]
+* [[Icod.Wod.SalesForce.Bulk.Query]]
+* [[Icod.Wod.SalesForce.Bulk.AggregateMutationOperationBase]]
 * [[Icod.Wod.Data.DbIODescriptorBase]]
 * [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
 * [[Icod.Wod.SalesForce.Bulk.Wait]]
