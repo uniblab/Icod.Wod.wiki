@@ -19,7 +19,7 @@ A value to indicate whether to encode special characters when converting Json to
 === WriteArrayAttribute ===
 A value to indicate whether to write the Json.NET array attribute. This attribute helps preserve arrays when converting the written Xml back to Json.
 === ChangeFileExtension ===
-A Boolean which, if true, will append <code>.xml</code> to the name of the output document.  The default value is <code>true</code>.
+A Boolean which, if <code>true</code>, will append <code>.xml</code> to the name of the output document.  The default value is <code>true</code>.
 
 
 == See Also ==
