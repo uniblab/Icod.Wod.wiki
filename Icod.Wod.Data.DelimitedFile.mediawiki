@@ -29,3 +29,4 @@ A System.String specifying the record separator, or line separator, of the text 
 * [[Icod.Wod.Data.TextFileBase]]
 * [[Icod.Wod.Data.FixedWidthFile]]
 * [https://tools.ietf.org/html/rfc4180]
+* [http://www.catb.org/jargon/html/U/Unix-brain-damage.html]
