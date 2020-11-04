@@ -1,0 +1,17 @@
+The ScalarFile implements the logic necessary to reading-from or writing-to single-value files.
+
+== Inheritance ==
+* Icod.Wod.Data.ScalarFile 
+** [[Icod.Wod.Data.DataFileBase]]
+*** [[Icod.Wod.File.FileBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.Data.ITableDestination]]
+*** [[Icod.Wod.Data.ITableSource]]
+
+
+== See Also ==
+* [[Icod.Wod.Data.DataFileBase]]
+* [[Icod.Wod.Data.TextFileBase]]
+* [[Icod.Wod.Data.JsonFile]]
+* [[Icod.Wod.Data.XmlFile]]
