@@ -17,10 +17,6 @@ The number of lines at the end of the file to omit.
 === RecordSeparator ===
 A string specifying the line-ending token.  The default value is CR-LF pair (`\r\n` or `#10;#13;`).
 
-== Methods ==
-=== GetCodePage ===
-Returns the System.Text.Encoding value associated with the specified CodePage property.
-
 == See Also ==
 * [[Icod.Wod.File.RmDir]]
 * [[Icod.Wod.File.RmZip]]
