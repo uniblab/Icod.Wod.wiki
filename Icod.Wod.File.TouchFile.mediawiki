@@ -3,9 +3,10 @@ The TouchFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstra
 == Inheritance ==
 * Icod.Wod.File.TouchFile
 ** [[Icod.Wod.File.FileOperationBase]]
-*** [[Icod.Wod.File.FileDescriptor]]
-**** [[Icod.Wod.File.IFile]]
-*** [[Icod.Wod.File.IStep]]
+*** [[Icod.Wod.File.FileBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.IStep]]
 
 == See Also ==
 * [[Icod.Wod.File.ExistsFile]]
