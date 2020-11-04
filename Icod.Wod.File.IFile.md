@@ -27,3 +27,4 @@ A Boolean indicating if, when accessing resources via Ftp or Ftps, if the PASV m
 ## See Also
 * [[Icod.Wod.File.FileDescriptor]]
 * [[Icod.Wod.File.SshKeyFileDescriptor]]
+* [https://www.ietf.org/rfc/rfc959.txt]
