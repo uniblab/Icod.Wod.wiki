@@ -7,11 +7,13 @@ The BulkAggregateOperation class serves as a container for zero or more SalesFor
 
 == Properties ==
 === InstanceName ===
-A System.String which identifies a SalesForce credential within the app/web.config or the [[Icod.Wod.WorkOrder.SFCredentials]] collection, very similar to the Icod.Wod.ConnectionStringEntry.Name property.
+A System.String which identifies a SalesForce credential within the app/web.config or the [[Icod.Wod.WorkOrder.SFCredentials]] collection, very similar to the System.Configuration.ConnectionStringSettings.Name property.
 === Operations ===
 An array of zero or more [[Icod.Wod.SalesForce.AggregateOperationBase]] elements specifying the work to perform.  All specified operations are performed in parallel, and the BulkAggregateOperation does not return until all complete.
 
 == See Also ==
 * [[Icod.Wod.SalesForce.AggregateOperationBase]]
 * [[Icod.Wod.SalesForce.SFOperationBase]]
+* [[Icod.Wod.WorkOrder]]
 * [https://developer.salesforce.com/docs/atlas.en-us.api_bulk_v2.meta/api_bulk_v2/introduction_bulk_api_2.htm]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.configuration.connectionstringsettings?view=dotnet-plat-ext-3.1]
