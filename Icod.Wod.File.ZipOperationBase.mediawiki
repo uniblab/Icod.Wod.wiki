@@ -5,9 +5,9 @@ Fundamentally a Zip archive is similar to a hybrid between a file and a director
 == Inheritance ==
 * Icod.Wod.File.ZipOperationBase
 ** [[Icod.Wod.File.FileOperationBase]]
-*** [[Icod.Wod.File.IStep]]
 *** [[Icod.Wod.File.FileDescriptor]]
 **** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.File.IStep]]
 
 == Properties ==
 === TruncateEntryName ===
