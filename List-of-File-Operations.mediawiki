@@ -1,4 +1,9 @@
 
+:foo
+;bar
+;:baz
+;;quux
+
 * File Operations Class Hierarchy
 
 ** [[Icod.Wod.File.FileOperationBase]] operations
