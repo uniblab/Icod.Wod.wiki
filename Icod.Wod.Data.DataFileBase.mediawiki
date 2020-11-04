@@ -1,4 +1,4 @@
-The DataFileBase abstract class defines the minimum functionality for defining the columns of text data files.
+The DataFileBase abstract class defines the minimum functionality for defining the columns of text data files.  The most common implementation invoked is the [[Icod.Wod.Data.DelimitedFile]].
 
 == Inheritance ==
 * Icod.Wod.Data.DataFileBase
