@@ -1,8 +1,13 @@
 The SshKeyFileDescriptor class extends the [[Icod.Wod.File.FileDescriptor]] class and represents an Ssh key file, necessary for a great many Sftp operations.
 
-## Properties
-### KeyFilePassword
+== Inheritance ==
+* Icod.Wod.File.SshKeyFileDescriptor
+** [[Icod.Wod.File.FileDescriptor]]
+*** [[Icod.Wod.File.IFile]]
+
+== Properties ==
+=== KeyFilePassword ===
 The password used to decrypt the Ssh key file.
 
-## See Also
+== See Also ==
 * [[Icod.Wod.File.FileDescriptor]]
