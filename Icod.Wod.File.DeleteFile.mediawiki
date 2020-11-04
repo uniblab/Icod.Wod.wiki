@@ -3,13 +3,10 @@ The DeleteFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstr
 == Inheritance ==
 * Icod.Wod.File.DeleteFile
 ** [[Icod.Wod.File.FileOperationBase]]
-*** [[Icod.Wod.File.FileDescriptor]]
-**** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.File.FileBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IFile]]
 *** [[Icod.Wod.File.IStep]]
-
-== Properties ==
-=== Recurse ===
-A System.Boolean which if <code>true</code> will attempt to delete the specified directory and all subdirectories; otherwise only the specified directory will attempt to be deleted.  The default value is <code>false</code>.
 
 == See Also ==
 * [[Icod.Wod.File.RmDir]]
