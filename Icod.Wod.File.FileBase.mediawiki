@@ -3,6 +3,7 @@ The FileBase abstract class extends the [[Icod.Wod.File.FileDescriptor]] class w
 == Inheritance ==
 * Icod.Wod.File.FileBase
 ** [[Icod.Wod.File.FileDescriptor]]
+*** [[Icod.Wod.File.IFile]]
 
 == Properties ==
 === BufferLength ===
