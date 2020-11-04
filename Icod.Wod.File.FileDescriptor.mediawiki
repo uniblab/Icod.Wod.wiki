@@ -21,6 +21,8 @@ The Username credential when accessing ftp/ftps/sftp/http/https resources.  This
 The Password credential when accessing ftp/ftps/sftp/http/https resources.  This may be null or empty.
 === UsePassive ===
 A Boolean indicating if, when accessing resources via Ftp or Ftps, if the PASV mode should be engaged.
+=== SshKeyFile ===
+An [[Icod.Wod.File.SshKeyFileDescriptor]] implementation specifying the Ssh key to use.
 
 == Methods ==
 === GetFileHandler ===
