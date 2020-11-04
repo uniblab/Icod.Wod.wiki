@@ -9,10 +9,6 @@ The ListZip class implements the [[Icod.Wod.File.BinaryZipOperationBase]] class 
 ****** [[Icod.Wod.File.IFile]]
 ***** [[Icod.Wod.File.IStep]]
 
-== Properties ==
-=== BufferLength ===
-The length of the buffer, in bytes, to use when reading-from or writing-to files. The default value is <code>16384</code>.
-
 == See Also ==
 * [[Icod.Wod.File.ListFile]]
 * [[Icod.Wod.File.BinaryZipOperationBase]]
