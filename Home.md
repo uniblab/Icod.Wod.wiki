@@ -1,4 +1,4 @@
-Welcome to the wiki for the Icod Word on Demand Framework, Icod.Wod!
+Welcome to the wiki for the Icod Work on Demand Framework, Icod.Wod!
 
 ## Major Topics
 * [[List of File Operations]]
