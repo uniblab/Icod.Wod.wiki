@@ -23,7 +23,7 @@ A System.Boolean determining if the values will be trimmed of white space.  The 
 === ForceQuote ===
 A System.Boolean determining if the values will be enquoted even if not necessary.  The default value is <code>true</code>.
 === RecordSeparator ===
-A System.String specifying the record separator, or line separator, of the text file.
+A System.String specifying the record separator, or line separator, of the text file.  The default value is a carriage-return+line-feed pair (<code>CRLF</code>, or <code>\r\n</code>, <code>&#13;&#10;</code>).  It should be noted some systems suffer from Unix brain damage and will improperly terminate their records with a base line-feed (<code>LF</code>, <code>\n</code>, <code>&#10;</code>).
 
 == See Also ==
 * [[Icod.Wod.Data.TextFileBase]]
