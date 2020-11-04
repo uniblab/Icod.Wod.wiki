@@ -1,4 +1,6 @@
 ## [[Icod.Wod.File.FileOperationBase]] operations
+### [[Icod.Wod.File.ChopFile]]
+Rewrite the specified file(s) but skipping over the specified number of lines at the beginning or the end of the file.
 ### [[Icod.Wod.File.DeleteFile]]
 Attempts to delete the specified file(s).
 ### [[Icod.Wod.File.ExecuteFile]]
