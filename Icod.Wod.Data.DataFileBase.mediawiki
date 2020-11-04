@@ -19,6 +19,8 @@ A System.Boolean specifying if the data written to the file should be appended t
 * [[Icod.Wod.Data.FileImport]]
 * [[Icod.Wod.Data.ColumnBase]]
 * [[Icod.Wod.Data.TextFileBase]]
+* [[Icod.Wod.Data.DelimitedFile]]
+* [[Icod.Wod.Data.FixedWidthFile]]
 * [[Icod.Wod.Data.JsonFile]]
 * [[Icod.Wod.Data.XmlFile]]
 * [[Icod.Wod.Data.ScalarFile]]
