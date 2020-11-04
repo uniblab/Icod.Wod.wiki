@@ -25,4 +25,4 @@ Returns the System.Text.Encoding to be used when working with the files describe
 == See Also ==
 * [[Icod.Wod.File.FileOperationBase]]
 * [[Icod.Wod.File.FileDescriptor]]
-* http://www.catb.org/jargon/html/U/Unix-brain-damage.html
+* [http://www.catb.org/jargon/html/U/Unix-brain-damage.html]
