@@ -39,41 +39,41 @@
 
 
 **** [[Icod.Wod.File.BinaryCompressedFileOperationBase]] operations
-***** [[Icod.Wod.File.DeflateFile]]
-Uses the deflate algorithm to either compress or decompress the specified file(s).
-***** [[Icod.Wod.File.GzipFile]]
-Uses the gzip algorithm to either compress or decompress the specified file(s).
+*****; [[Icod.Wod.File.DeflateFile]]
+*****: Uses the deflate algorithm to either compress or decompress the specified file(s).
+*****; [[Icod.Wod.File.GzipFile]]
+*****: Uses the gzip algorithm to either compress or decompress the specified file(s).
 
 
 **** [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
-***** [[Icod.Wod.File.HeadFile]]
-Writes the beginning portion of the specified file(s) to specified output file(s).
-***** [[Icod.Wod.File.TailFile]]
-Writes the ending portion of the specified file(s) to specified output file(s).
+*****; [[Icod.Wod.File.HeadFile]]
+*****: Writes the beginning portion of the specified file(s) to specified output file(s).
+*****; [[Icod.Wod.File.TailFile]]
+*****: Writes the ending portion of the specified file(s) to specified output file(s).
 
 
 **** [[Icod.Wod.File.FileOrDirectoryListerBase]] operations
-***** [[Icod.Wod.File.List]]
-Lists the file and subdirectory entries of the specified directory in a specified output file.
-***** [[Icod.Wod.File.ListDirectory]]
-Lists the directory entries of the specified directory in a specified output file.
-***** [[Icod.Wod.File.ListFile]]
-Lists the file entries of the specified directory in a specified output file.
+*****; [[Icod.Wod.File.List]]
+*****: Lists the file and subdirectory entries of the specified directory in a specified output file.
+*****; [[Icod.Wod.File.ListDirectory]]
+*****: Lists the directory entries of the specified directory in a specified output file.
+*****; [[Icod.Wod.File.ListFile]]
+*****: Lists the file entries of the specified directory in a specified output file.
 
 
 *** [[Icod.Wod.File.ZipOperationBase]] operations
-**** [[Icod.Wod.File.AddZip]]
-Appends the specified file(s) to an existing Zip archive.
-**** [[Icod.Wod.File.MkZip]]
-Creates a Zip archive and attaches any specified files.
-**** [[Icod.Wod.File.RmZip]]
-Removes the specified file(s) from the Zip archive.
-**** [[Icod.Wod.File.TouchZip]]
-Creates the specified Zip file if it does not exist; otherwise it opens it for writing and then closes it after writing zero bytes, leaving the file size unchanged but updating (if tracked by the target system) the last access and last write times.
+****; [[Icod.Wod.File.AddZip]]
+****: Appends the specified file(s) to an existing Zip archive.
+****; [[Icod.Wod.File.MkZip]]
+****: Creates a Zip archive and attaches any specified files.
+****; [[Icod.Wod.File.RmZip]]
+****: Removes the specified file(s) from the Zip archive.
+****; [[Icod.Wod.File.TouchZip]]
+****: Creates the specified Zip file if it does not exist; otherwise it opens it for writing and then closes it after writing zero bytes, leaving the file size unchanged but updating (if tracked by the target system) the last access and last write times.
 
 
 **** [[Icod.Wod.File.BinaryZipOperationBase]] operations
-***** [[Icod.Wod.File.ListZip]]
-Lists the contents of a Zip archive to another file, much like a directory listing.
-***** [[Icod.Wod.File.FromZip]]
-Extracts specified files from a Zip archive.
+*****; [[Icod.Wod.File.ListZip]]
+*****: Lists the contents of a Zip archive to another file, much like a directory listing.
+*****; [[Icod.Wod.File.FromZip]]
+*****: Extracts specified files from a Zip archive.
