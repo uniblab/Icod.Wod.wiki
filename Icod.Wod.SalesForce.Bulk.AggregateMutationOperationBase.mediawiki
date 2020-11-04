@@ -29,3 +29,5 @@ An optional [[Icod.Wod.SalesForce.DbDestination]] to where Success results shoul
 * [[Icod.Wod.SalesForce.Bulk.Update]]
 * [[Icod.Wod.SalesForce.Bulk.Upsert]]
 * [https://developer.salesforce.com/docs/atlas.en-us.api_bulk_v2.meta/api_bulk_v2/bulk_ingest.htm]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.data.missingschemaaction?view=netcore-3.1]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.data.common.dataadapter.missingmappingaction?view=netcore-3.1]
