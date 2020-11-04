@@ -30,3 +30,5 @@ A [[Icod.Wod.SalesForce.Bulk.Wait]] value which controls the waiting/sleeping/po
 * [[Icod.Wod.Data.DbIODescriptorBase]]
 * [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
 * [[Icod.Wod.SalesForce.Bulk.Wait]]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.data.missingschemaaction?view=netcore-3.1]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.data.common.dataadapter.missingmappingaction?view=netcore-3.1]
