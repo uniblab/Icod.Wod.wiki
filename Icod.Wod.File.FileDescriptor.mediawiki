@@ -6,13 +6,13 @@ The FileDescriptor class implements the [[Icod.Wod.File.IFile]] interface and of
 
 == Properties ==
 === Name ===
-The name component of the file's pathname.  This can be simple (ex, <code>foo.csv`), may contain wildcards (ex, <code>foo.*`), or, in the case of many http-based services, contain the resource name and/or query string (ex, <code>eployeeList?type=Employees`).  This is combined with the following Path property to generate a pathname.  If null or empty, then the Path is assumed to be the full pathname.
+The name component of the file's pathname.  This can be simple (ex, <code>foo.csv</code>), may contain wildcards (ex, <code>foo.*</code>), or, in the case of many http-based services, contain the resource name and/or query string (ex, <code>eployeeList?type=Employees</code>).  This is combined with the following Path property to generate a pathname.  If null or empty, then the Path is assumed to be the full pathname.
 === Path ===
-The path or pathname portion of the file.  If the aforementioned Name property is null or empty, then this is interpreted to be a full pathname (ex, <code>https://www.example.com/employees/list?type=FullTime`, <code>C:\users\fred\foo.csv`).
-Supported paths include any filesystem for which the host environment has a driver (FAT, FAT32, CDFS, CIFS, NTFS, NFS, all the various file systems in the UNIX and Linux world, et al.), or any valid Ftp/Ftps/Sftp/Http/Https Url or "directory" fragment (ex, <code>https://www.example.com/services/EmployeeList`).
-Local paths may be absolute (ex, <code>C:\users\fred`, `/usr/fred`) or relative (ex, <code>..\..\jobs\daily`, <code>.\foo\bar\baz`).  Paths are relative to the current working directory.
+The path or pathname portion of the file.  If the aforementioned Name property is null or empty, then this is interpreted to be a full pathname (ex, <code>https://www.example.com/employees/list?type=FullTime</code>, <code>C:\users\fred\foo.csv</code>).
+Supported paths include any filesystem for which the host environment has a driver (FAT, FAT32, CDFS, CIFS, NTFS, NFS, all the various file systems in the UNIX and Linux world, et al.), or any valid Ftp/Ftps/Sftp/Http/Https Url or "directory" fragment (ex, <code>https://www.example.com/services/EmployeeList</code>).
+Local paths may be absolute (ex, <code>C:\users\fred</code>, </code>/usr/fred</code>) or relative (ex, <code>..\..\jobs\daily</code>, <code>.\foo\bar\baz</code>).  Paths are relative to the current working directory.
 === RegexPattern ===
-If present, this regular expression is used to further refine search matches.  For example, there may be many files matched by the Name of <code>foo*.csv`, but we might only care about those named <code>foo` followed by three digits.  Thus we might use `foo*.csv` for the Name property and the RegexPattern would be <code>foo(\d{3})\.csv$`.
+If present, this regular expression is used to further refine search matches.  For example, there may be many files matched by the Name of <code>foo*.csv</code>, but we might only care about those named <code>foo</code> followed by three digits.  Thus we might use </code>foo*.csv</code> for the Name property and the RegexPattern would be <code>foo(\d{3})\.csv$</code>.
 === SearchOption ===
 An enumeration corresponding to the System.IO.SearchOption values, with identical semantics.  This is governs how files are located.  Often used in conjunction with the aforementioned RegexPattern property.
 === Username ===
