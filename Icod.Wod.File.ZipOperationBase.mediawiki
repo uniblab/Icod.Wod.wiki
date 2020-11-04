@@ -3,7 +3,7 @@ The ZipOperationBase abstract class implements the [[Icod.Wod.File.FileOperation
 Fundamentally a Zip archive is similar to a hybrid between a file and a directory, in that one can work with the archive itself as an atomic file, but one can also add or remove files to and from it.
 
 == Inheritance ==
-* [[Icod.Wod.File.ZipOperationBase]]
+* Icod.Wod.File.ZipOperationBase
 ** [[Icod.Wod.File.FileOperationBase]]
 *** [[Icod.Wod.File.IStep]]
 *** [[Icod.Wod.File.FileDescriptor]]
