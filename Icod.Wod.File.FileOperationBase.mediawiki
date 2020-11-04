@@ -2,8 +2,9 @@ The FileOperationBase abstract class serves as the parent of most file operation
 
 == Inheritance ==
 * Icod.Wod.File.FileOperationBase
-** [[Icod.Wod.File.FileDescriptor]]
-*** [[Icod.Wod.File.IFile]]
+** [[Icod.Wod.File.FileBase]]
+*** [[Icod.Wod.File.FileDescriptor]]
+**** [[Icod.Wod.File.IFile]]
 ** [[Icod.Wod.File.IStep]]
 
 == See Also ==
