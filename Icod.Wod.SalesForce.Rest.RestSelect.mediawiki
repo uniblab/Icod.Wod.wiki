@@ -1,0 +1,20 @@
+This class implements the [[Icod.Wod.SalesForce.SFOperationBase]] to return data from SalesForce via arbitrary SOQL queries using the Rest API.
+
+== Inheritance ==
+* Icod.Wod.SalesForce.Rest.RestSelect
+** [[Icod.Wod.SalesForce.SFOperationBase]]
+** [[Icod.Wod.Data.ITableSource]]
+** [[Icod.Wod.IStep]]
+
+== Properties ==
+=== InstanceName ==
+A System.String which identifies a SalesForce credential within the app/web.config, or the icod.wod.sfCredentials element within a Work on Demand schematic file, very similar to the Icod.Wod.ConnectionStringEntry.Name property.
+=== Soql ===
+The SOQL query to execute within the SalesForce cloud, specified as a System.String.
+=== Destination ===
+An [[Icod.Wod.SalesForce.DbDestination]] specifying exactly into which database and table the results of the SalesForce query should be loaded.
+
+== See Also ==
+* [[Icod.Wod.SalesForce.SFOperationBase]]
+* [[Icod.Wod.Configuration.SalesForceCredentialElement]]
+* [https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_list.htm]
