@@ -47,13 +47,6 @@ Lists the directory entries of the specified directory in a specified output fil
 Lists the file entries of the specified directory in a specified output file.
 
 
-## [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
-### [[Icod.Wod.File.HeadFile]]
-Writes the beginning portion of the specified file(s) to specified output file(s).
-### [[Icod.Wod.File.TailFile]]
-Writes the ending portion of the specified file(s) to specified output file(s).
-
-
 ## [[Icod.Wod.File.ZipOperationBase]] operations
 ### [[Icod.Wod.File.AddZip]]
 Appends the specified file(s) to an existing Zip archive.
