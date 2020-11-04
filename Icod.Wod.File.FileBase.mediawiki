@@ -1,0 +1,27 @@
+The FileBase abstract class extends the [[Icod.Wod.File.FileDescriptor]] class with several properties and an additional helper method primarily useful for processing text files.
+
+== Inheritance ==
+* Icod.Wod.File.FileBase
+** [[Icod.Wod.File.FileDescriptor]]
+
+== Properties ==
+=== BufferLength ===
+The length of the buffer, in bytes, to use when reading-from or writing-to files.  The default value is <code>16384</code>.
+
+=== CodePage ===
+A string containing either the name of the code page (ex, <code>us-ascii</code>) or the number of the code page (ex, <code>437</code>).  The default value is <code>windows-1252</code>.
+
+=== RecordSeparator ===
+A String indicating how records are terminated in text-based data files.  The default value is a carriage-return+line-feed pair (<code>CRLF</code>, or <code>\r\n</code>, <code>&#13;&#10;</code>).  It should be noted some systems suffer from Unix brain damage and will improperly terminate their records with a base line-feed (<code>LF</code>, <code>\n</code>, <code>&#10;</code>).
+
+=== WriteIfEmpty ===
+A Boolean indicating if an output file should be generated if there is no output data.  If <code>true</code>, a file will always be generated even if it is empty; otherwise a file will be generated only if there is data to write.  The default value is <code>false</code>.
+
+== Methods ==
+=== GetEncoding ===
+Returns the System.Text.Encoding to be used when working with the files described by this instance.
+
+== See Also ==
+* [[Icod.Wod.File.FileOperationBase]]
+* [[Icod.Wod.File.FileDescriptor]]
+* http://www.catb.org/jargon/html/U/Unix-brain-damage.html
