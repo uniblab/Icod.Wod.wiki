@@ -4,9 +4,10 @@ The RmZip class implements the [[Icod.Wod.File.ZipOperationBase]] class and remo
 * Icod.Wod.File.RmZip
 ** [[Icod.Wod.File.ZipOperationBase]]
 *** [[Icod.Wod.File.FileOperationBase]]
-**** [[Icod.Wod.File.FileDescriptor]]
-***** [[Icod.Wod.File.IFile]]
-**** [[Icod.Wod.File.IStep]]
+**** [[Icod.Wod.File.FileBase]]
+***** [[Icod.Wod.File.FileDescriptor]]
+****** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.IStep]]
 
 == See Also ==
 * [[Icod.Wod.File.FromZip]]
