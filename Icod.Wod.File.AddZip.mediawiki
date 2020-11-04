@@ -6,7 +6,7 @@ The AddZip class implements the [[Icod.Wod.File.ZipOperationBase]] class to supp
 *** [[Icod.Wod.File.FileOperationBase]]
 **** [[Icod.Wod.File.FileDescriptor]]
 ***** [[Icod.Wod.File.IFile]]
-**** [[Icod.Wod.File.IStep]]
+**** [[Icod.Wod.IStep]]
 
 == See Also ==
 * [[Icod.Wod.File.RmZip]]
