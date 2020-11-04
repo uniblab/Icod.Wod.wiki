@@ -10,8 +10,12 @@ Fundamentally a Zip archive is similar to a hybrid between a file and a director
 *** [[Icod.Wod.File.IStep]]
 
 == Properties ==
+=== CodePage ===
+A string containing either the name of the code page (ex, <code>us-ascii</code>) or the number of the code page (ex, <code>437</code>).  The default value is <code>windows-1252</code>.
 === TruncateEntryName ===
 A System.Boolean indicating if the directory name should be included with the file when it is added to the Zip archive.  If <code>true</code>, directory information is removed from the filename when it is removed or listed from the Zip archive.
+=== WriteIfEmpty ===
+A Boolean indicating if an output file should be generated if there is no output data.  If <code>true</code>, a file will always be generated even if it is empty; otherwise a file will be generated only if there is data to write.  The default value is <code>false</code>.
 
 === Source ===
 An array of one or more [[Icod.Wod.File.FileDescriptor]] instances.
