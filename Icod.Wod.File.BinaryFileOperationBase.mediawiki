@@ -5,7 +5,7 @@ The BinaryFileOperationBase abstract class defines binary file operations; that 
 ** [[Icod.Wod.File.FileOperationBase]]
 *** [[Icod.Wod.File.FileDescriptor]]
 **** [[Icod.Wod.File.IFile]]
-*** [[Icod.Wod.File.IStep]]
+*** [[Icod.Wod.IStep]]
 
 == Properties ==
 === Destination ===
