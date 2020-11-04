@@ -1,0 +1,10 @@
+
+== Inheritance ==
+* Icod.Wod.Data.DbIODescriptorBase
+** [[Icod.Wod.Data.DbOperationBase]]
+*** [[Icod.Wod.Data.DbDescriptorBase]]
+*** [[Icod.Wod.Data.ITableSource]]
+*** [[Icod.Wod.Data.ITableDestination]]
+
+
+== See Also ==
