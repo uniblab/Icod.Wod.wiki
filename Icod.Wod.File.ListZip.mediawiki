@@ -13,4 +13,4 @@ The ListZip class implements the [[Icod.Wod.File.BinaryZipOperationBase]] class 
 == See Also ==
 * [[Icod.Wod.File.ListFile]]
 * [[Icod.Wod.File.BinaryZipOperationBase]]
-* https://tools.ietf.org/html/rfc4180
+* [https://tools.ietf.org/html/rfc4180]
