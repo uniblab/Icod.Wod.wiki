@@ -1,0 +1,26 @@
+This class defines all steps and tasks to be performed together as a single job.
+
+== Properties ==
+=== JobName ===
+The name of the job.
+=== EmailTo ===
+The address to where an email should be sent in the event of an exception.
+=== ConnectionStrings ===
+An array of zero or more [[Icod.Wod.ConnectionStringEntry]] values, extending and overriding any ConnectionStringSettings values defined in the app/web.config.
+=== SFCredentials ===
+An array of zero or more [[Icod.Wod.SalesForce.Credential]] values, extending and overriding any defined in the $/configuration/icod.wod.sfCredentials section of the app/web.config.
+=== Variables ===
+An array of zero or more [[Icod.Wod.Variable]] values to be used by the job.
+=== Steps ===
+An array of zero or more [[Icod.Wod.IStep]] values, to be executed in sequence.
+
+== Methods ==
+=== Run ===
+Launches the job and executes each task defined in the Steps property, in sequence.
+
+== See Also == 
+* [[Icod.Wod.IStep]]
+* [[Icod.Wod.Variable]]
+* [[Icod.Wod.ConnectionStringEntry]]
+* [[Icod.Wod.Configuration.SalesForceCredentialElement]]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.configuration.connectionstringsettings?view=dotnet-plat-ext-3.1]
