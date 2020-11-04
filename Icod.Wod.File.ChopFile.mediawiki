@@ -9,13 +9,13 @@ The ChopFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstrac
 
 == Properties ==
 === CodePage ===
-A string containing either the name of the code page (ex, <code>us-ascii</code>) or the number of the code page (ex, `437`). The default value is `windows-1252`.
+A string containing either the name of the code page (ex, <code>us-ascii</code>) or the number of the code page (ex, <code>437</code>). The default value is <code>windows-1252</code>.
 === Head ===
 The number of lines at the beginning to skip over.
 === Tail ===
 The number of lines at the end of the file to omit.
 === RecordSeparator ===
-A string specifying the line-ending token.  The default value is CR-LF pair (`\r\n` or `#10;#13;`).
+A string specifying the line-ending token.  The default value is CR-LF pair (<code>\r\n</code> or <code>&#10;&#13;</code>).
 
 == See Also ==
 * [[Icod.Wod.File.RmDir]]
