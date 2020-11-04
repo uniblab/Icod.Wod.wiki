@@ -6,8 +6,8 @@ The FromZip class implements the [[Icod.Wod.File.BinaryZipOperationBase]] class 
 *** [[Icod.Wod.File.ZipOperationBase]]
 **** [[Icod.Wod.File.FileOperationBase]]
 ***** [[Icod.Wod.File.FileDescriptor]]
-****** [[Icod.Wod.File.IStep]]
-******* [[Icod.Wod.File.IFile]]
+****** [[Icod.Wod.File.IFile]]
+***** [[Icod.Wod.File.IStep]]
 
 == See Also ==
 * [[Icod.Wod.File.CopyFile]]
