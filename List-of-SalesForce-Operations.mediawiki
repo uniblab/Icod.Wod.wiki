@@ -1,0 +1,5 @@
+* List of SalesForce Operations
+**; [[Icod.Wod.SalesForce.Rest.RestSelect]]
+**: Returns the results of a SOQL query via the Rest Api.
+**; [[Icod.Wod.SalesForce.Bulk.BulkAggregateOperation]]
+**: Performs zero or more [[Icod.Wod.SalesForce.Bulk.Delete]], [[Icod.Wod.SalesForce.Bulk.Update]], [[Icod.Wod.SalesForce.Bulk.Insert]], [[Icod.Wod.SalesForce.Bulk.Upsert]], or [[Icod.Wod.SalesForce.Bulk.Query]] operations in parallel. 
