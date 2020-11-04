@@ -18,7 +18,7 @@ A System.Boolean indicating if the directory name should be included with the fi
 A Boolean indicating if an output file should be generated if there is no output data.  If <code>true</code>, a file will always be generated even if it is empty; otherwise a file will be generated only if there is data to write.  The default value is <code>false</code>.
 
 === Source ===
-An array of one or more [[Icod.Wod.File.FileDescriptor]] instances.
+An array of zero or more [[Icod.Wod.File.FileDescriptor]] instances.
 
 == See Also ==
 * [[Icod.Wod.File.AddZip]]
