@@ -20,3 +20,5 @@ An [[Icod.Wod.Data.DataFileBase]] specifying the file to which the data is to be
 * [[Icod.Wod.Data.FileImport]]
 * [[Icod.Wod.Data.DataFileBase]]
 * [[Icod.Wod.Data.DbIODescriptorBase]]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.data.missingschemaaction?view=netcore-3.1]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.data.common.dataadapter.missingmappingaction?view=netcore-3.1]
