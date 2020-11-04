@@ -1,0 +1,31 @@
+The DelimitedFile class implements the [[Icod.Wod.Data.TextFileBase]] abstract class to read-from and write-to delimited text files, such as CSV.
+
+== Inheritance ==
+* Icod.Wod.Data.DelimitedFile
+** [[Icod.Wod.Data.TextFileBase]]
+*** [[Icod.Wod.Data.DataFileBase]]
+**** [[Icod.Wod.File.FileBase]]
+***** [[Icod.Wod.File.FileDescriptor]]
+****** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.Data.ITableDestination]]
+**** [[Icod.Wod.Data.ITableSource]]
+*** [[Icod.Wod.Data.IRecordSeparator]]
+
+== Properties ==
+=== FieldSeperator ===
+Specifies the System.Char which separates the fields.  The default value is the comma, <code>,</code> (<code>44</code> in an Xml Schematic).
+=== QuoteChar ===
+Specifies the System.Char which identifies the character to be used for enquoting values.  The default value is the double-quote, <code>"</code> (<code>32</code> in an Xml Schematic).
+=== ConvertEmptyStringToNull ===
+A System.Boolean determining if the values comparing to System.String.Empty will be converted to <code>null</code> before further processing.  The default value is <code>true</code>.
+=== TrimValues ===
+A System.Boolean determining if the values will be trimmed of white space.  The default value is <code>true</code>.
+=== ForceQuote ===
+A System.Boolean determining if the values will be enquoted even if not necessary.  The default value is <code>true</code>.
+=== RecordSeparator ===
+A System.String specifying the record separator, or line separator, of the text file.
+
+== See Also ==
+* [[Icod.Wod.Data.TextFileBase]]
+* [[Icod.Wod.Data.FixedWidthFile]]
+* [https://tools.ietf.org/html/rfc4180]
