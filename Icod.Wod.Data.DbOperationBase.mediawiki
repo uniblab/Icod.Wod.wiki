@@ -1,28 +1,10 @@
-The DbOperationBase abstract class further refines the [[Icod.Wod.Data.DbDescriptorBase]] class to work with I/O files.
+The DbOperationBase abstract class further refines the [[Icod.Wod.Data.DbDescriptorBase]] as a common root for arbitrary commands and file I/O.
 
 == Inheritance ==
 * Icod.Wod.Data.DbOperationBase
 ** [[Icod.Wod.Data.DbDescriptorBase]]
-** [[Icod.Wod.Data.ITableSource]]
-** [[Icod.Wod.Data.ITableDestination]]
-
-== Properties ==
-=== UpdateBatchSize ===
-Gets or sets a value that enables or disables batch processing support, and specifies the number of commands that can be executed in a batch.
-=== MissingSchemaAction ===
-A System.Data.MissingSchemaAction value specifying the action to take when adding data to the System.Data.DataSet and the required System.Data.DataTable or System.Data.DataColumn is missing.  The default value is <code>Ignore</code>.
-=== MissingMappingAction ===
-A System.Data.MissingMappingAction specifying the action that occurs when a mapping is missing from a source table or column.  The default value is <code>Ignore</code>.
-=== ColumnMapping ===
-An array of zero or more [[Icod.Wod.Data.ColumnMap]] values specifying how source and destination columns match up.  Mapping is only necessary when column names differ.
-=== TableName ===
-The name of the Table into which records are to be imported.  One may specify the schema name, or one may rely upon the SchemaName property.
-=== SchemaQuery ===
-An optional query used to interrogate the schema of the database table and columns.  If not specified, the system will attempt to specify the structure via a simple <code>select top 0</code> query.
-
-
-
 
 == See Also ==
 * [[Icod.Wod.Data.DbDescriptorBase]]
-* [https://docs.microsoft.com/en-us/dotnet/api/system.data.common.dbdataadapter?view=netcore-3.1]
+* [[Icod.Wod.Data.DbCommand]]
+* [[Icod.Wod.Data.DbIODescriptorBase]]
