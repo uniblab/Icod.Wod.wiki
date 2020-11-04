@@ -3,9 +3,10 @@ The MkDir class implements of the [[Icod.Wod.File.FileOperationBase]] abstract c
 == Inheritance ==
 * Icod.Wod.File.MkDir
 ** [[Icod.Wod.File.FileOperationBase]]
-*** [[Icod.Wod.File.FileDescriptor]]
-**** [[Icod.Wod.File.IFile]]
-*** [[Icod.Wod.File.IStep]]
+*** [[Icod.Wod.File.FileBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.IStep]]
 
 == See Also ==
 * [[Icod.Wod.File.RmDir]]
