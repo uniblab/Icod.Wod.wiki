@@ -1,6 +1,6 @@
 When a file operation is attempted, such as copying a file or removing a directory, the Path property of the corresponding [[Icod.Wod.File.FileDescriptor]] instance is analyzed to determine which particular handler should be invoked.  There are several types supported.
 
-== Inheritance ==
+== Class Hierarchy ==
 * [[Icod.Wod.File.FileHandlerBase]]
 ** [[Icod.Wod.File.LocalFileHandler]]
 ** [[Icod.Wod.File.RemoteFileHandlerBase]]
