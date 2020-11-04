@@ -1,7 +1,7 @@
 The Delete class submits a v2 Bulk Api request to the SalesForce to update records.
 
 == Inheritance ==
-* Icod.Wod.SalesForce.Bulk.Delete
+* Icod.Wod.SalesForce.Bulk.Update
 ** [[Icod.Wod.SalesForce.Bulk.AggregateMutationOperationBase]]
 *** [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]]
 **** [[Icod.Wod.Data.DbIODescriptorBase]]
