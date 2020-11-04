@@ -13,49 +13,49 @@ Attempts to remove a directory.
 Creates the specified file if it does not exist; otherwise it opens it for writing and then closes it after writing zero bytes, leaving the file size unchanged but updating (if tracked by the target system) the last access and last write times.
 
 
-## [[Icod.Wod.File.BinaryFileOperationBase]] operations
-### [[Icod.Wod.File.AppendFile]]
+### [[Icod.Wod.File.BinaryFileOperationBase]] operations
+#### [[Icod.Wod.File.AppendFile]]
 Attempts to append a file to the end of another.
-### [[Icod.Wod.File.CopyFile]]
+#### [[Icod.Wod.File.CopyFile]]
 Attempts to copy the specified file(s) from one location to another.
-### [[Icod.Wod.File.JsonToXml]]
+#### [[Icod.Wod.File.JsonToXml]]
 Converts a Json file to an Xml file.
-### [[Icod.Wod.File.PrefixFile]]
+#### [[Icod.Wod.File.PrefixFile]]
 Prepends each line (or record) with specified text.
-### [[Icod.Wod.File.PruneFile]]
+#### [[Icod.Wod.File.PruneFile]]
 Strips lines from the specified file(s) if completely empty.
-### [[Icod.Wod.File.RebaseFile]]
+#### [[Icod.Wod.File.RebaseFile]]
 Converts the specified file(s) from one code page to another.
-### [[Icod.Wod.File.RenameFile]]
+#### [[Icod.Wod.File.RenameFile]]
 Attempts to change the name of a file.
-### [[Icod.Wod.File.SuffixFile]]
+#### [[Icod.Wod.File.SuffixFile]]
 Appends each line (or record) with specified text.
-### [[Icod.Wod.File.XmlToJson]]
+#### [[Icod.Wod.File.XmlToJson]]
 Converts an Xml file to a Json file.
-### [[Icod.Wod.File.XmlTransformFile]]
+#### [[Icod.Wod.File.XmlTransformFile]]
 Transform the specified Xml file(s) by applying an Xsl (Xml Style sheet).
 
 
-## [[Icod.Wod.File.BinaryCompressedFileOperationBase]]
-### [[Icod.Wod.File.DeflateFile]]
+#### [[Icod.Wod.File.BinaryCompressedFileOperationBase]] operations
+##### [[Icod.Wod.File.DeflateFile]]
 Uses the deflate algorithm to either compress or decompress the specified file(s).
-### [[Icod.Wod.File.GzipFile]]
+##### [[Icod.Wod.File.GzipFile]]
 Uses the gzip algorithm to either compress or decompress the specified file(s).
 
 
-## [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
-### [[Icod.Wod.File.HeadFile]]
+#### [[Icod.Wod.File.CountBinaryFileOperationBase]] operations
+##### [[Icod.Wod.File.HeadFile]]
 Writes the beginning portion of the specified file(s) to specified output file(s).
-### [[Icod.Wod.File.TailFile]]
+##### [[Icod.Wod.File.TailFile]]
 Writes the ending portion of the specified file(s) to specified output file(s).
 
 
-## [[Icod.Wod.File.FileOrDirectoryListerBase]] operations
-### [[Icod.Wod.File.List]]
+#### [[Icod.Wod.File.FileOrDirectoryListerBase]] operations
+##### [[Icod.Wod.File.List]]
 Lists the file and subdirectory entries of the specified directory in a specified output file.
-### [[Icod.Wod.File.ListDirectory]]
+##### [[Icod.Wod.File.ListDirectory]]
 Lists the directory entries of the specified directory in a specified output file.
-### [[Icod.Wod.File.ListFile]]
+##### [[Icod.Wod.File.ListFile]]
 Lists the file entries of the specified directory in a specified output file.
 
 
