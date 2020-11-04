@@ -2,7 +2,7 @@ This interface is implemented by classes which expose data as an enumeration of 
 
 == Methods ==
 === ReadTables ===
-Returns a System.Collections.Generic.IEnumerable<System.Data.DataTable> to retrieve records.
+Returns a <nowiki>System.Collections.Generic.IEnumerable<System.Data.DataTable></nowiki> to retrieve records.
 
 == See Also ==
 * [[Icod.Wod.Data.DataFileBase]]
