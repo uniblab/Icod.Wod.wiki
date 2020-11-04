@@ -4,8 +4,9 @@ The CopyFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] a
 * Icod.Wod.File.CopyFile
 ** [[Icod.Wod.File.BinaryFileOperationBase]]
 *** [[Icod.Wod.File.FileOperationBase]]
-**** [[Icod.Wod.File.FileDescriptor]]
-***** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.File.FileBase]]
+***** [[Icod.Wod.File.FileDescriptor]]
+****** [[Icod.Wod.File.IFile]]
 **** [[Icod.Wod.IStep]]
 
 == Properties ==
