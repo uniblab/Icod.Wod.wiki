@@ -11,11 +11,10 @@ Fundamentally a Zip archive is similar to a hybrid between a file and a director
 
 == Properties ==
 === TruncateEntryName ===
-A Boolean indicating if the directory name should be included with the file when it is added to the Zip archive.  If `true`, directory information is removed from the filename when it is removed or listed from the Zip archive.
+A System.Boolean indicating if the directory name should be included with the file when it is added to the Zip archive.  If <code>true</code>, directory information is removed from the filename when it is removed or listed from the Zip archive.
 
 === Source ===
 An array of one or more [[Icod.Wod.File.FileDescriptor]] instances.
-
 
 == See Also ==
 * [[Icod.Wod.File.AddZip]]
