@@ -1,10 +1,18 @@
 Similar to the [[Icod.Wod.File.BinaryFileOperationBase]], the BinaryZipOperationBase abstract class, which implements [[Icod.Wod.File.ZipOperationBase]], includes the notion of a Destination.  It is with this class how the contents of a Zip archive can be unpacked into a specific Destination or the names of the contents can be retrieved into a Csv file.
 
-## Properties
-### Destination
+== Inheritance ==
+* [[Icod.Wod.File.BinaryZipOperationBase]]
+** [[Icod.Wod.File.ZipOperationBase]]
+*** [[Icod.Wod.File.FileOperationBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IStep]]
+****** [[Icod.Wod.File.IFile]]
+
+== Properties ==
+=== Destination ===
 A [[Icod.Wod.File.FileDescriptor]] instance.
 
-## See Also
+== See Also ==
 * [[Icod.Wod.File.FromZip]]
 * [[Icod.Wod.File.ListZip]]
 * [[Icod.Wod.File.ZipOperationBase]]
