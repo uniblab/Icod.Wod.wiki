@@ -1,0 +1,23 @@
+== List of Work on Demand Pseudovariables ==
+
+=== WorkOrder Variables ===
+A user-defined list of name-value pairs stored in the Icod.Wod.WorkOrder.Variables array.  Accessed as <code>"%var:" + name + "%"</code>, as in <code>%var:CustomerEmailList%</code>.  See [[Icod.Wod.Variable]].
+
+=== Current Date-Time Format Values ===
+Formats the current date-time via a standard date-time format string, accessed via <code>"%wod:DateTime{" + formatString + "}%"</code>.  Example, a file archive identified by year, month, day, and current time: <code>\\someServer\jobs\archive\%wod:DateTime{yyyy}%\%wod:DateTime{MM}%\%wod:DateTime{yyyy-MM-dd}%T%wod:DateTime{HHmmss}%.zip</code>.
+
+=== AppSettings Values ===
+Retrieves values from the $/config/appSettings collection of the app/web.config.
+
+=== Command Line Arguments ===
+Retrieves values from the array of arguments returned from the System.Environment.GetCommandLineArgs function.
+
+=== System Environment Values ===
+Retrieves values from the system environment via the System.Environment.GetEnvironmentVariable function.
+
+== See Also ==
+* [[Icod.Wod.Variable]]
+* [https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings]
+* [https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.environment.getcommandlineargs?view=netcore-3.1]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.environment.getenvironmentvariable?view=netcore-3.1]
