@@ -5,9 +5,10 @@ The ListZip class implements the [[Icod.Wod.File.BinaryZipOperationBase]] class 
 ** [[Icod.Wod.File.BinaryZipOperationBase]]
 *** [[Icod.Wod.File.ZipOperationBase]]
 **** [[Icod.Wod.File.FileOperationBase]]
-***** [[Icod.Wod.File.FileDescriptor]]
-****** [[Icod.Wod.File.IFile]]
-***** [[Icod.Wod.File.IStep]]
+***** [[Icod.Wod.File.FileBase]]
+****** [[Icod.Wod.File.FileDescriptor]]
+******* [[Icod.Wod.File.IFile]]
+***** [[Icod.Wod.IStep]]
 
 == See Also ==
 * [[Icod.Wod.File.ListFile]]
