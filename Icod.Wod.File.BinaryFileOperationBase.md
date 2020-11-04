@@ -1,11 +1,17 @@
-The BinaryFileOperationBase abstract class defines binary file operations; that is to say those with a notion of "source" and "destintion" or "output", such as [[CopyFile]] or [[DeflateFile]].  The instance itself defines the "source", and output is specified by the Destination property.
+The BinaryFileOperationBase abstract class defines binary file operations; that is to say those with a notion of "source" and "destintion" or "output", such as [[Icod.Wod.File.CopyFile]] or [[Icod.Wod.File.DeflateFile]].  The instance itself defines the "source", and output is specified by the Destination property.
 
-## Properties
-### Destination
-An [[Icod.Wod.File.FileDescriptor]] specifying the destination of output file(s).
+== Inheritance ==
+* Icod.Wod.File.BinaryFileOperationBase
+** [[Icod.Wod.File.FileOperationBase]]
+*** [[Icod.Wod.File.FileDescriptor]]
+**** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.File.IStep]]
 
+== Properties ==
+=== Destination ===
+A [[Icod.Wod.File.FileDescriptor]] instance.
 
-## See Also
+== See Also ==
 * [[Icod.Wod.File.AppendFile]]
 * [[Icod.Wod.File.CopyFile]]
 * [[Icod.Wod.File.DeflateFile]]
