@@ -6,7 +6,7 @@ The AppendFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]]
 *** [[Icod.Wod.File.FileOperationBase]]
 **** [[Icod.Wod.File.FileDescriptor]]
 ***** [[Icod.Wod.File.IFile]]
-**** [[Icod.Wod.File.IStep]]
+**** [[Icod.Wod.IStep]]
 
 == Properties ==
 === Move ===
