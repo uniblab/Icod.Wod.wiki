@@ -1,6 +1,12 @@
 The FileOperationBase abstract class serves as the parent of most file operations, and inherits from the [[Icod.Wod.File.FileBase]] abstract class and [[Icod.Wod.IStep]] interface.  The instance describes either the file(s) of interest, in the case of unary operations such as [[Icod.Wod.File.DeleteFile]], or the source file(s) in the case of binary operations, such as [[Icod.Wod.File.GzipFile]].
 
-## See Also
+== Inheritance ==
+* Icod.Wod.File.FileOperationBase
+** [[Icod.Wod.File.FileDescriptor]]
+*** [[Icod.Wod.File.IFile]]
+** [[Icod.Wod.File.IStep]]
+
+== See Also ==
 * [[Icod.Wod.File.DeleteFile]]
 * [[Icod.Wod.File.ExecuteFile]]
 * [[Icod.Wod.File.ExistsFile]]
