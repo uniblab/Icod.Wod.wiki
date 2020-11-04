@@ -13,7 +13,7 @@ Retrieves values from the $/config/appSettings collection of the app/web.config 
 Retrieves values from the array of arguments returned from the System.Environment.GetCommandLineArgs function via the <code>"%cmd:" + index + "%"</code> pattern.  Ex: <code>%cmd:2%</code>.
 
 === System Environment Values ===
-Retrieves values from the system environment via the System.Environment.GetEnvironmentVariable function via the <code>"%env:" + name + "%"</code> pattern.  Ex: <code>%env:temp%</code>.
+Retrieves values from the system environment via the System.Environment.GetEnvironmentVariable function via the <code>"%env:" + name + "%"</code> pattern.  Ex: <code>%env:computername%</code>.
 
 == See Also ==
 * [[Icod.Wod.Variable]]
