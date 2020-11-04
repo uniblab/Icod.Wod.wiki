@@ -16,26 +16,26 @@
 
 
 *** [[Icod.Wod.File.BinaryFileOperationBase]] operations
-**** [[Icod.Wod.File.AppendFile]]
-***** Attempts to append a file to the end of another.
-**** [[Icod.Wod.File.CopyFile]]
-***** Attempts to copy the specified file(s) from one location to another.
-**** [[Icod.Wod.File.JsonToXml]]
-***** Converts a Json file to an Xml file.
-**** [[Icod.Wod.File.PrefixFile]]
-***** Prepends each line (or record) with specified text.
-**** [[Icod.Wod.File.PruneFile]]
-***** Strips lines from the specified file(s) if completely empty.
-**** [[Icod.Wod.File.RebaseFile]]
-***** Converts the specified file(s) from one code page to another.
-**** [[Icod.Wod.File.RenameFile]]
-***** Attempts to change the name of a file.
-**** [[Icod.Wod.File.SuffixFile]]
-***** Appends each line (or record) with specified text.
-**** [[Icod.Wod.File.XmlToJson]]
-***** Converts an Xml file to a Json file.
-**** [[Icod.Wod.File.XmlTransformFile]]
-***** Transform the specified Xml file(s) by applying an Xsl (Xml Style sheet).
+****; [[Icod.Wod.File.AppendFile]]
+****: Attempts to append a file to the end of another.
+****; [[Icod.Wod.File.CopyFile]]
+****: Attempts to copy the specified file(s) from one location to another.
+****; [[Icod.Wod.File.JsonToXml]]
+****: Converts a Json file to an Xml file.
+****; [[Icod.Wod.File.PrefixFile]]
+****: Prepends each line (or record) with specified text.
+****; [[Icod.Wod.File.PruneFile]]
+****: Strips lines from the specified file(s) if completely empty.
+****; [[Icod.Wod.File.RebaseFile]]
+****: Converts the specified file(s) from one code page to another.
+****; [[Icod.Wod.File.RenameFile]]
+****: Attempts to change the name of a file.
+****; [[Icod.Wod.File.SuffixFile]]
+****: Appends each line (or record) with specified text.
+****; [[Icod.Wod.File.XmlToJson]]
+****: Converts an Xml file to a Json file.
+****; [[Icod.Wod.File.XmlTransformFile]]
+****: Transform the specified Xml file(s) by applying an Xsl (Xml Style sheet).
 
 
 **** [[Icod.Wod.File.BinaryCompressedFileOperationBase]] operations
