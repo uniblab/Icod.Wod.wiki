@@ -1,5 +1,11 @@
 The ChopFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstract class, containing logic to rewrite a file via the appropriate [[Icod.Wod.File.FileHandlerBase]], but skipping over the specified number of lines at the beginning of the file or the end of the file.
 
+== Inheritance ==
+* Icod.Wod.File.ChopFile
+** [[Icod.Wod.File.FileOperationBase]]
+*** [[Icod.Wod.File.FileDescriptor]]
+**** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.File.IStep]]
 
 == Properties ==
 === CodePage ===
