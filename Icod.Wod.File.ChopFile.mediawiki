@@ -15,7 +15,7 @@ The number of lines at the beginning to skip over.
 === Tail ===
 The number of lines at the end of the file to omit.
 === RecordSeparator ===
-A String indicating how records are terminated in text-based data files.  The default value is a carriage-return+line-feed pair (<code>CRLF</code>, or <code>\r\n</code>, <code>&#13;&#10;</code>).  It should be noted some systems suffer from Unix brain damage and will improperly terminate their records with a base line-feed (<code>LF</code>, <code>\n</code>, <code>&=10;<code>).
+A String indicating how records are terminated in text-based data files.  The default value is a carriage-return+line-feed pair (<code>CRLF</code>, or <code>\r\n</code>, <code>&#13;&#10;</code>).  It should be noted some systems suffer from Unix brain damage and will improperly terminate their records with a base line-feed (<code>LF</code>, <code>\n</code>, <code>&#10;</code>).
 
 == See Also ==
 * [[Icod.Wod.File.RmDir]]
