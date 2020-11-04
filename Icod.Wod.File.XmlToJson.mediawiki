@@ -1,0 +1,19 @@
+The JsonToXml class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to translate the specified Xml file(s) as Json files to the Destination.
+
+== Inheritance ==
+* Icod.Wod.File.XmlToJson
+** [[Icod.Wod.File.BinaryFileOperationBase]]
+*** [[Icod.Wod.File.FileOperationBase]]
+**** [[Icod.Wod.File.FileBase]]
+***** [[Icod.Wod.File.FileDescriptor]]
+****** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.IStep]]
+
+== Properties ==
+=== ChangeFileExtension ===
+A Boolean which, if true, will append <code>.json</code> to the name of the output document.  The default value is <code>true</code>.
+
+== See Also ==
+* [[Icod.Wod.File.JsonToXml]]
+* [[Icod.Wod.File.XmlTransformFile]]
+* [[Icod.Wod.File.BinaryFileOperationBase]]
