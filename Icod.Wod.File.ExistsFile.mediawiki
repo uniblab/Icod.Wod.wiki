@@ -1,0 +1,18 @@
+ExistsFile implements of the [[Icod.Wod.File.FileOperationBase]] abstract class, executing a specified series of tasks if any of the specified file(s) are found.
+
+== Inheritance ==
+* Icod.Wod.File.ExistsFile
+** [[Icod.Wod.File.FileOperationBase]]
+*** [[Icod.Wod.File.FileBase]]
+**** [[Icod.Wod.File.FileDescriptor]]
+***** [[Icod.Wod.File.IFile]]
+*** [[Icod.Wod.IStep]]
+
+
+== Properties ==
+=== Steps ===
+An array of zero or more tasks each implementing the [[Icod.Wod.IStep]] interface, to perform if any of the specified file(s) exist.
+
+== See Also ==
+* [[Icod.Wod.File.FileOperationBase]]
+* [[List of File Operations]]
