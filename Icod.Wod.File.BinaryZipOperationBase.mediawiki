@@ -5,8 +5,8 @@ Similar to the [[Icod.Wod.File.BinaryFileOperationBase]], the BinaryZipOperation
 ** [[Icod.Wod.File.ZipOperationBase]]
 *** [[Icod.Wod.File.FileOperationBase]]
 **** [[Icod.Wod.File.FileDescriptor]]
-***** [[Icod.Wod.File.IStep]]
-****** [[Icod.Wod.File.IFile]]
+***** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.File.IStep]]
 
 == Properties ==
 === Destination ===
