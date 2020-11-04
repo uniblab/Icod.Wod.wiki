@@ -5,7 +5,7 @@ The ChopFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstrac
 ** [[Icod.Wod.File.FileOperationBase]]
 *** [[Icod.Wod.File.FileDescriptor]]
 **** [[Icod.Wod.File.IFile]]
-*** [[Icod.Wod.File.IStep]]
+*** [[Icod.Wod.IStep]]
 
 == Properties ==
 === CodePage ===
