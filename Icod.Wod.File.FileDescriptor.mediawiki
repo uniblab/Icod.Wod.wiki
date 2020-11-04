@@ -3,7 +3,6 @@ The FileDescriptor class implements the [[Icod.Wod.File.IFile]] interface and of
 == Inheritance ==
 * Icod.Wod.File.FileDescriptor
 ** [[Icod.Wod.File.IFile]]
-* [[Icod.Wod.File.IStep]]
 
 == Methods ==
 === GetFileHandler ===
