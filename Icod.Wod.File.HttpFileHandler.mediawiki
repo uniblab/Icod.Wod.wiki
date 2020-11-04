@@ -1,0 +1,9 @@
+Implements the [[Icod.Wod.File.RemoteFileHandlerBase]] class to perform operations over the Http and Https protocols.  One may not [[Icod.Wod.File.AppendFile]], [[Icod.Wod.File.DeleteFile]], [[Icod.Wod.File.ExecuteFile]], [[Icod.Wod.File.MkDir]], [[Icod.Wod.File.RmDir]], [[Icod.Wod.File.TouchFile]], [[Icod.Wod.File.List]], [[Icod.Wod.File.ListDirectory]], or [[Icod.Wod.File.ListFile]] with this handler.
+
+== Inheritance ==
+* Icod.Wod.File.HttpFileHandler
+** [[Icod.Wod.File.RemoteFileHandlerBase]]
+*** [[Icod.Wod.File.FileHandlerBase]]
+
+== See Also ==
+* [[Icod.Wod.File.RemoteFileHandlerBase]]
