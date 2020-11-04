@@ -7,13 +7,13 @@ A user-defined list of name-value pairs stored in the Icod.Wod.WorkOrder.Variabl
 Formats the current date-time via a standard date-time format string, accessed via <code>"%wod:DateTime{" + formatString + "}%"</code>.  Example, a file archive identified by year, month, day, and current time: <code>\\someServer\jobs\archive\%wod:DateTime{yyyy}%\%wod:DateTime{MM}%\%wod:DateTime{yyyy-MM-dd}%T%wod:DateTime{HHmmss}%.zip</code>.
 
 === AppSettings Values ===
-Retrieves values from the $/config/appSettings collection of the app/web.config.
+Retrieves values from the $/config/appSettings collection of the app/web.config via the <code>"%app:" + name + "%"</code> pattern.  Ex: <code>%app:photoDirectory%</code>.
 
 === Command Line Arguments ===
-Retrieves values from the array of arguments returned from the System.Environment.GetCommandLineArgs function.
+Retrieves values from the array of arguments returned from the System.Environment.GetCommandLineArgs function via the <code>"%cmd:" + index + "%"</code> pattern.  Ex: <code>%cmd:2%</code>.
 
 === System Environment Values ===
-Retrieves values from the system environment via the System.Environment.GetEnvironmentVariable function.
+Retrieves values from the system environment via the System.Environment.GetEnvironmentVariable function via the <code>"%env:" + name + "%"</code> pattern.  Ex: <code>%env:temp%</code>.
 
 == See Also ==
 * [[Icod.Wod.Variable]]
