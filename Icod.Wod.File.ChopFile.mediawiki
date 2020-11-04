@@ -9,7 +9,7 @@ The ChopFile class implements of the [[Icod.Wod.File.FileOperationBase]] abstrac
 
 == Properties ==
 === CodePage ===
-A string containing either the name of the code page (ex, `us-ascii`) or the number of the code page (ex, `437`). The default value is `windows-1252`.
+A string containing either the name of the code page (ex, <code>us-ascii</code>) or the number of the code page (ex, `437`). The default value is `windows-1252`.
 === Head ===
 The number of lines at the beginning to skip over.
 === Tail ===
