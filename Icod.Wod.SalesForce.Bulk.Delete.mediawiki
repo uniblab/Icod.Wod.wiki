@@ -14,5 +14,6 @@ The Delete class submits a v2 Bulk Api request to the SalesForce to delete recor
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.AggregateMutationOperationBase]]
 * [[Icod.Wod.SalesForce.Bulk.Insert]]
+* [[Icod.Wod.SalesForce.Bulk.Query]]
 * [[Icod.Wod.SalesForce.Bulk.Update]]
 * [[Icod.Wod.SalesForce.Bulk.Upsert]]
