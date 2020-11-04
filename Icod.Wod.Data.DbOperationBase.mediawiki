@@ -2,7 +2,7 @@ The DbOperationBase abstract class further refines the [[Icod.Wod.Data.DbDescrip
 
 == Inheritance ==
 * Icod.Wod.Data.DbOperationBase
-** [[Icod.Wod.Data.DbOperationBase]]
+** [[Icod.Wod.Data.DbDescriptorBase]]
 ** [[Icod.Wod.Data.ITableSource]]
 ** [[Icod.Wod.Data.ITableDestination]]
 
