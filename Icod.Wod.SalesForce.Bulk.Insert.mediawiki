@@ -14,6 +14,7 @@ The Delete class submits a v2 Bulk Api request to the SalesForce to insert recor
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.AggregateMutationOperationBase]]
 * [[Icod.Wod.SalesForce.Bulk.Delete]]
+* [[Icod.Wod.SalesForce.Bulk.Query]]
 * [[Icod.Wod.SalesForce.Bulk.Update]]
 * [[Icod.Wod.SalesForce.Bulk.Upsert]]
 * [https://developer.salesforce.com/docs/atlas.en-us.api_bulk_v2.meta/api_bulk_v2/walkthrough_upload_data.htm]
