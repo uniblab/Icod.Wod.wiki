@@ -19,4 +19,4 @@ An [[Icod.Wod.Data.DataFileBase]] specifying the file from which the data is to 
 == See Also ==
 * [[Icod.Wod.Data.FileExport]]
 * [[Icod.Wod.Data.DataFileBase]]
-* [Icod.Wod.Data.DbIODescriptorBase]]
+* [[Icod.Wod.Data.DbIODescriptorBase]]
