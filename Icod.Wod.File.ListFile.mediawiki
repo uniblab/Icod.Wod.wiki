@@ -1,4 +1,4 @@
-The ListFile class implements the [[Icod.Wod.File.FileOrDirectoryListerBase]] class to write, of the specified directory, as a Csv file, the names of all the files within it.  The Csv output does not have a header, and a single column of ( file ) is assumed, where file may be a full file pathname or merely a file name.
+The ListFile class implements the [[Icod.Wod.File.FileOrDirectoryListerBase]] class to write, of the specified directory, as a Csv file, the names of all the files within it.  The Csv output does not have a header, and a single column of ( file ) is assumed, where file may be a full file pathname or merely a file name as per the TruncateEntryName property.
 
 == Inheritance ==
 * Icod.Wod.File.ListFile
@@ -7,16 +7,6 @@ The ListFile class implements the [[Icod.Wod.File.FileOrDirectoryListerBase]] cl
 **** [[Icod.Wod.File.FileDescriptor]]
 ***** [[Icod.Wod.File.IFile]]
 **** [[Icod.Wod.File.IStep]]
-
-== Properties ==
-=== BufferLength ===
-The length of the buffer, in bytes, to use when reading-from or writing-to files.  The default value is <code>16384</code>.
-=== CodePage ===
-A string containing either the name of the code page (ex, <code>us-ascii</code>) or the number of the code page (ex, <code>437</code>).  The default value is <code>windows-1252</code>.
-=== TruncateEntryName ===
-A System.Boolean indicating if the directory name should be included with the file when it is included in  the output.  If <code>true</code>, directory information is removed from the filename when it is included in output.  The default value is <code>true</code>.
-=== WriteIfEmpty ===
-A Boolean indicating if an output file should be generated if there is no output data.  If <code>true</code>, a file will always be generated even if it is empty; otherwise a file will be generated only if there is data to write.  The default value is <code>false</code>.
 
 == See Also ==
 * [[Icod.Wod.File.List]]
