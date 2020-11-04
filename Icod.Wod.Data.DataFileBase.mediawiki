@@ -5,6 +5,8 @@ The DataFileBase abstract class defines the minimum functionality for defining t
 ** [[Icod.Wod.File.FileBase]]
 *** [[Icod.Wod.File.FileDescriptor]]
 **** [[Icod.Wod.File.IFile]]
+** [[Icod.Wod.Data.ITableDestination]]
+** [[Icod.Wod.Data.ITableSource]]
 
 == Properties ==
 === Columns ===
