@@ -59,19 +59,19 @@ Lists the directory entries of the specified directory in a specified output fil
 Lists the file entries of the specified directory in a specified output file.
 
 
-## [[Icod.Wod.File.ZipOperationBase]] operations
-### [[Icod.Wod.File.AddZip]]
+### [[Icod.Wod.File.ZipOperationBase]] operations
+#### [[Icod.Wod.File.AddZip]]
 Appends the specified file(s) to an existing Zip archive.
-### [[Icod.Wod.File.MkZip]]
+#### [[Icod.Wod.File.MkZip]]
 Creates a Zip archive and attaches any specified files.
-### [[Icod.Wod.File.RmZip]]
+#### [[Icod.Wod.File.RmZip]]
 Removes the specified file(s) from the Zip archive.
-### [[Icod.Wod.File.TouchZip]]
+#### [[Icod.Wod.File.TouchZip]]
 Creates the specified Zip file if it does not exist; otherwise it opens it for writing and then closes it after writing zero bytes, leaving the file size unchanged but updating (if tracked by the target system) the last access and last write times.
 
 
-## [[Icod.Wod.File.BinaryZipOperationBase]] operations
-### [[Icod.Wod.File.ListZip]]
+#### [[Icod.Wod.File.BinaryZipOperationBase]] operations
+##### [[Icod.Wod.File.ListZip]]
 Lists the contents of a Zip archive to another file, much like a directory listing.
-### [[Icod.Wod.File.FromZip]]
+##### [[Icod.Wod.File.FromZip]]
 Extracts specified files from a Zip archive.
