@@ -2,13 +2,20 @@ The FileOrDirectoryListerBase abstract class defines the concept of listing the 
 
 Destination will not have a header row.
 
+== Inheritance ==
+* Icod.Wod.File.FileOrDirectoryListerBase
+** [[Icod.Wod.File.BinaryFileOperationBase]]
+*** [[Icod.Wod.File.FileOperationBase]]
+**** [[Icod.Wod.File.FileBase]]
+***** [[Icod.Wod.File.FileDescriptor]]
+****** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.IStep]]
 
-## Properties
-### TruncateEntryName
+== Properties ==
+=== TruncateEntryName ===
 A Boolean indicating if the full pathname or only the name should be recorded in the output Destination.  If `true`, only the file name will be recorded; otherwise the file pathname will be recorded.
 
-
-## See Also
+== See Also ==
 * [[Icod.Wod.File.List]]
 * [[Icod.Wod.File.ListFile]]
 * [[Icod.Wod.File.ListDirectory]]
