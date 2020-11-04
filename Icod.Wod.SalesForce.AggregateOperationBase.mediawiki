@@ -1,0 +1,30 @@
+
+== Inheritance ==
+* Icod.Wod.SalesForce.Bulk.AggregateOperationBase
+** [[Icod.Wod.Data.DbIODescriptorBase]]
+*** [[Icod.Wod.Data.DbOperationBase]]
+**** [[Icod.Wod.Data.DbDescriptorBase]]
+*** [[Icod.Wod.Data.ITableSource]]
+*** [[Icod.Wod.Data.ITableDestination]]
+** [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
+
+== Properties ==
+=== ApiVersion ===
+A System.Decimal, formatted to the tenths place, identifying which version-specific end-point of the SalesForce cloud to use.  The default value us <code>47.0</code>.
+=== BatchSize ===
+A System.Int32 specifying how many records the SalesForce cloud should process at a time, for delete, update, upsert, and insert operations; or how many at a time to return from a SOQL query.  The default value is <code>10000</code>.
+=== MissingSchemaAction ===
+A System.Data.MissingSchemaAction value which specifies how the internal System.Data.DataAdapter should behave.  The default value is <code>Ignore</code>.
+=== MissingMappingAction ===
+A System.Data.MissingMappingAction value which specifies how the internal System.Data.DataAdapter should behave.  The default value is <code>Ignore</code>.
+=== Tag ===
+An arbitrary, and optional, System.String to identify the current operation in logs and data output.  The default value is <code>null</code>.
+=== Wait ===
+A [[Icod.Wod.SalesForce.Bulk.Wait]] value which controls the waiting/sleeping/polling logic of the operation.  The default value is <code>null</code>.
+
+
+== See Also ==
+* [[Icod.Wod.SalesForce.Bulk.BulkAggregateOperation]]
+* [[Icod.Wod.Data.DbIODescriptorBase]]
+* [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
+* [[Icod.Wod.SalesForce.Bulk.Wait]]
