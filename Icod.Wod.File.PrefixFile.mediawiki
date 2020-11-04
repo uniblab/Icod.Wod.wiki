@@ -1,9 +1,18 @@
 The PrefixFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to begin each line (or record) of the specified text file(s) with a specific string.
 
-## Properties
-### Prefix
+== Inheritance ==
+* Icod.Wod.File.PrefixFile
+** [[Icod.Wod.File.BinaryFileOperationBase]]
+*** [[Icod.Wod.File.FileOperationBase]]
+**** [[Icod.Wod.File.FileBase]]
+***** [[Icod.Wod.File.FileDescriptor]]
+****** [[Icod.Wod.File.IFile]]
+**** [[Icod.Wod.IStep]]
+
+== Properties ==
+=== Prefix ===
 The string to prefix each line (or record) of the specified file(s).
 
-## See Also
+== See Also ==
 * [[Icod.Wod.File.SuffixFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
