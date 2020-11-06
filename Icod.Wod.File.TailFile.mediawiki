@@ -17,3 +17,4 @@ The number of lines of interest.  If this value is positive, then only the last 
 == See Also ==
 * [[Icod.Wod.File.HeadFile]]
 * [[Icod.Wod.File.CountBinaryFileOperationBase]]
+* [[List of Operations]]
