@@ -1,4 +1,4 @@
-The Email class sends email messages, with or without attachments, and formatted or plain-text.
+The Email class sends email messages, with or without attachments, and formatted or plain-text.  Mail delivery is determined by the $/configuration/system.net/mailSettings element in the app/web.config.
 
 == Inheritance ==
 * Icod.Wod.Email
@@ -29,5 +29,6 @@ An array of zero or more [[Icod.Wod.File.FileDescriptor]] values to attach to th
 == See Also ==
 * [[Icod.Wod.IStep]]
 * [[List of Operations]]
+* [https://docs.microsoft.com/en-us/dotnet/framework/configure-apps/file-schema/network/mailsettings-element-network-settings]
 
  
