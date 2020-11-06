@@ -18,3 +18,4 @@ A [[Icod.Wod.File.FileDescriptor]] describing the Xslt file to use when applying
 * [[Icod.Wod.File.XmlToJson]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
 * [[Icod.Wod.File.FileDescriptor]]
+* [[List of Operations]]
