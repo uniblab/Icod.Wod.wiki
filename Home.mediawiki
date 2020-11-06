@@ -2,6 +2,14 @@ Welcome to the wiki for the Icod Work on Demand Framework, Icod.Wod!
 
 = Icod Work on Demand Framework =
 
+== Major Topics ==
+* [[List of Operations]]
+** [[List of Database Operations]]
+** [[List of File Operations]]
+** [[List of SalesForce Operations]]
+* [[List of Supported File Handlers]]
+* [[List of Work on Demand Pseudovariables]]
+
 == What the Hell is this thing? ==
 The Icod Work on Demand Framework, or WoD, is a class library and corresponding client program (Icod.Wod.Client, [https://github.com/uniblab/Icod.Wod.Client]) intended to automate a great variety of tasks.  Some tasks might be downloading a delimited file via Sftp, inserting that file into a database, and exporting some data to your SalesForce cloud.  Another option might be pulling data, exposed as Json feed, and importing into your own database, manipulating it, and then exporting a CSV report to a group via email.  Or maybe you just need something to archive a bunch of daily log files into a set of ZIP archives.  There is an extremely good chance the WoD has the functionality you need, even if that need is emptying a directory and then downloading a few hundred PDF's from an Ftp site back into that directory.
 
@@ -23,11 +31,3 @@ It's rather easy, IMHO.  Since we like intellisense and autocomplete there is a 
 == Do you have an example I could take a look at? ==
 Sure! Here is the schematic I used to rebase all the source code files to code page 1252, and then prepend each with a copyright notice.
 [https://pastebin.com/ruG9g3Jb]
-
-== Major Topics ==
-* [[List of Operations]]
-** [[List of Database Operations]]
-** [[List of File Operations]]
-** [[List of SalesForce Operations]]
-* [[List of Supported File Handlers]]
-* [[List of Work on Demand Pseudovariables]]
