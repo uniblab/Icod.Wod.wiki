@@ -9,10 +9,10 @@ The DataFileBase abstract class defines the minimum functionality for defining t
 ** [[Icod.Wod.Data.ITableSource]]
 
 == Properties ==
-=== Columns ===
-An array of zero or more [[Icod.Wod.Data.ColumnBase]] values specifying the columns of the data file.
-=== Append ===
-A System.Boolean specifying if the data written to the file should be appended to the file or if the file should be overwritten.
+; Columns
+: An array of zero or more [[Icod.Wod.Data.ColumnBase]] values specifying the columns of the data file.
+; Append
+: A System.Boolean specifying if the data written to the file should be appended to the file or if the file should be overwritten.
 
 == See Also ==
 * [[Icod.Wod.Data.FileExport]]
