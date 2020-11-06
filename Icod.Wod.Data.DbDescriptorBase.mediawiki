@@ -1,17 +1,16 @@
 The DbDescriptorBase abstract class specifies the core functionality for all database interactions.
 
 == Properties ==
-=== ConnectionStringName ===
-A name identifying a connection string either defined in the ConnectionStrings array of the [[Icod.Wod.WorkOrder]] or the app/web.config.
-=== CommandText ===
-The text query, or name of the function or stored procedure to execute.
-=== CommandTimeout ===
-The wait time (in seconds) before terminating the attempt to execute a command and generating an error.
-=== CommandType ===
-A System.Data.CommandType value identifying the meaning of CommandText.  The default value is <code>Text</code>.
-=== Namespace ===
-The Schema Name to use.
-
+; ConnectionStringName
+: A name identifying a connection string either defined in the ConnectionStrings array of the [[Icod.Wod.WorkOrder]] or the app/web.config.
+; CommandText
+: The text query, or name of the function or stored procedure to execute.
+; CommandTimeout
+: The wait time (in seconds) before terminating the attempt to execute a command and generating an error.
+; CommandType
+: A System.Data.CommandType value identifying the meaning of CommandText.  The default value is <code>Text</code>.
+; Namespace
+: The Schema Name to use.
 
 == See Also ==
 * [[Icod.Wod.Data.DbOperationBase]]
