@@ -10,8 +10,8 @@ The SuffixFile class implements of the Icod.Wod.File.BinaryFileOperationBase abs
 **** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== Suffix ===
-The System.String to suffix each line (or record) of the specified file(s).
+; Suffix
+: The System.String to suffix each line (or record) of the specified file(s).
 
 == See Also ==
 * [[Icod.Wod.File.PrefixFile]]
