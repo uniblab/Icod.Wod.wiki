@@ -9,12 +9,12 @@ Imports data from a file, identified by Source, into a database.
 *** [[Icod.Wod.Data.ITableDestination]]
 
 == Properties ==
-=== MissingSchemaAction ===
-A System.Data.MissingSchemaAction value specifying the action to take when adding data to the System.Data.DataSet and the required System.Data.DataTable or System.Data.DataColumn is missing.  The default value is <code>Ignore</code>.
-=== MissingMappingAction ===
-A System.Data.MissingMappingAction specifying the action that occurs when a mapping is missing from a source table or column.  The default value is <code>Ignore</code>.
-=== Source ===
-An [[Icod.Wod.Data.DataFileBase]] specifying the file from which the data is to be loaded into the database.
+; MissingSchemaAction
+: A System.Data.MissingSchemaAction value specifying the action to take when adding data to the System.Data.DataSet and the required System.Data.DataTable or System.Data.DataColumn is missing.  The default value is <code>Ignore</code>.
+; MissingMappingAction
+: A System.Data.MissingMappingAction specifying the action that occurs when a mapping is missing from a source table or column.  The default value is <code>Ignore</code>.
+; Source
+: An [[Icod.Wod.Data.DataFileBase]] specifying the file from which the data is to be loaded into the database.
 
 == See Also ==
 * [[Icod.Wod.Data.FileExport]]
