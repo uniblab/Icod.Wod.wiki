@@ -5,8 +5,8 @@ The RemoteFileHandlerBase abstract class exists to assist operations against wha
 ** [[Icod.Wod.File.FileHandlerBase]]
 
 == Properties ==
-=== PathSeparator ===
-A System.Char reporting the path separator of the current environment.  This always returns the forward slash, <code>/</code>.
+; PathSeparator
+: A System.Char reporting the path separator of the current environment.  This always returns the forward slash, <code>/</code>.
 
 == See Also ==
 * [[Icod.Wod.File.FileHandlerBase]]
