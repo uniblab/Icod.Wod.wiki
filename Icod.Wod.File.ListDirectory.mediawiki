@@ -12,3 +12,4 @@ The ListDirectory class implements the [[Icod.Wod.File.FileOrDirectoryListerBase
 * [[Icod.Wod.File.List]]
 * [[Icod.Wod.File.ListFile]]
 * [[Icod.Wod.File.FileOrDirectoryListerBase]]
+* [[List of File Operations]]
