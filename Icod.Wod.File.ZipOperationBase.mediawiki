@@ -2,6 +2,10 @@ The ZipOperationBase abstract class implements the [[Icod.Wod.File.FileOperation
 
 Fundamentally a Zip archive is similar to a hybrid between a file and a directory, in that one can work with the archive itself as an atomic file, but one can also add or remove files to and from it, similar to creating or deleting files within a directory.
 
+== Properties ==
+; TruncateEntryName
+: A System.Boolean specifying, if <code>true</code>, directory information from source files should be removed during processing; otherwise the pathname remains unchanged.  The default value is <code>true</code>.
+
 == Inheritance ==
 * Icod.Wod.File.ZipOperationBase
 ** [[Icod.Wod.File.FileOperationBase]]
