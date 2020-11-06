@@ -5,8 +5,8 @@ The Serial class implements the [[Icod.Wod.IStep]] interface to contain and exec
 ** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== Steps ===
-An array of zero or more [[Icod.Wod.IStep]] implementations.
+; Steps
+: An array of zero or more [[Icod.Wod.IStep]] implementations.
 
 == See Also ==
 * [[Icod.Wod.IStep]]
