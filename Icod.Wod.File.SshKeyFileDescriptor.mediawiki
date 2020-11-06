@@ -6,8 +6,8 @@ The SshKeyFileDescriptor class extends the [[Icod.Wod.File.FileDescriptor]] clas
 *** [[Icod.Wod.File.IFile]]
 
 == Properties ==
-=== KeyFilePassword ===
-The password used to decrypt the Ssh key file.
+; KeyFilePassword
+: The password used to decrypt the Ssh key file.
 
 == See Also ==
 * [[Icod.Wod.File.FileDescriptor]]
