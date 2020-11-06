@@ -12,18 +12,18 @@ The DelimitedFile class implements the [[Icod.Wod.Data.TextFileBase]] abstract c
 *** [[Icod.Wod.Data.IRecordSeparator]]
 
 == Properties ==
-=== FieldSeperator ===
-Specifies the System.Char which separates the fields.  The default value is the comma, <code>,</code> (<code>44</code> in an Xml Schematic).
-=== QuoteChar ===
-Specifies the System.Char which identifies the character to be used for enquoting values.  The default value is the double-quote, <code>"</code> (<code>34</code> in an Xml Schematic).
-=== ConvertEmptyStringToNull ===
-A System.Boolean determining if the values comparing to System.String.Empty will be converted to <code>null</code> before further processing.  The default value is <code>true</code>.
-=== TrimValues ===
-A System.Boolean determining if the values will be trimmed of white space.  The default value is <code>true</code>.
-=== ForceQuote ===
-A System.Boolean determining if the values will be enquoted even if not necessary.  The default value is <code>true</code>.
-=== RecordSeparator ===
-A System.String specifying the record separator, or line separator, of the text file.  The default value is a carriage-return+line-feed pair (<code>CRLF</code>, or <code>\r\n</code>, <code>&#13;&#10;</code>).  It should be noted some systems suffer from Unix brain damage and will improperly terminate their records with a base line-feed (<code>LF</code>, <code>\n</code>, <code>&#10;</code>).
+; FieldSeperator
+: Specifies the System.Char which separates the fields.  The default value is the comma, <code>,</code> (<code>44</code> in an Xml Schematic).
+; QuoteChar
+: Specifies the System.Char which identifies the character to be used for enquoting values.  The default value is the double-quote, <code>"</code> (<code>34</code> in an Xml Schematic).
+; ConvertEmptyStringToNull
+: A System.Boolean determining if the values comparing to System.String.Empty will be converted to <code>null</code> before further processing.  The default value is <code>true</code>.
+; TrimValues
+: A System.Boolean determining if the values will be trimmed of white space.  The default value is <code>true</code>.
+; ForceQuote
+: A System.Boolean determining if the values will be enquoted even if not necessary.  The default value is <code>true</code>.
+; RecordSeparator
+: A System.String specifying the record separator, or line separator, of the text file.  The default value is a carriage-return+line-feed pair (<code>CRLF</code>, or <code>\r\n</code>, <code>&#13;&#10;</code>).  It should be noted some systems suffer from Unix brain damage and will improperly terminate their records with a base line-feed (<code>LF</code>, <code>\n</code>, <code>&#10;</code>).
 
 == See Also ==
 * [[Icod.Wod.Data.TextFileBase]]
