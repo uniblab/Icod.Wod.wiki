@@ -13,4 +13,5 @@ The GzipFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] a
 == See Also ==
 * [[Icod.Wod.File.BinaryFileOperationBase]]
 * [[Icod.Wod.File.DeflateFile]]
+* [[List of File Operations]]
 * [https://tools.ietf.org/html/rfc1952]
