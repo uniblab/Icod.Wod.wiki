@@ -10,7 +10,7 @@ The PruneFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] 
 **** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== TrimLines ===
+; TrimLines
 A Boolean indicating if lines should be trimmed (have leading and trailing white-space removed) before comparing to the empty string.  If <code>true</code>, then all lines are trimmed of leading and trailing white-space before analysis and before output to the Destination; otherwise the lines are analyzed and output as-is.  The default value is <code>false</code>.
 
 == See Also ==
