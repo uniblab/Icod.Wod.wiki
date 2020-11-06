@@ -11,8 +11,8 @@ The Query class retrieves data from the SalesForce cloud via a SOQL.
 *** [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
 
 == Properties ==
-=== Soql ===
-The SOQL query to execute within the SalesForce cloud, specified as a System.String.
+; Soql
+: The SOQL query to execute within the SalesForce cloud, specified as a System.String.
 
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]]
