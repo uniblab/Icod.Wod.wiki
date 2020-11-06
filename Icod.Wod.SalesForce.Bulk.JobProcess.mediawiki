@@ -1,0 +1,15 @@
+The JobProcess class is a triplet aggregating the [[Icod.Wod.SalesForce.LoginResponse]], [[Icod.Wod.IStep]], and [[Icod.Wod.Semaphore]] necessary to coordinate SalesForce Bulk Operations.  It is not directly invoked or configured by user code, but is infrastructure.
+
+== Properties ==
+=== LoginResponse ===
+The [[Icod.Wod.SalesForce.LoginResponse]] containing the identity to use when performing the associated work.
+=== IStep ===
+The specific [[Icod.Wod.IStep]] invoking the work.
+=== Semaphore ===
+The [[Icod.Wod.Semaphore]] is a helper class which transparently supports both kernel-mode and user-mode semaphores.
+
+== See Also ==
+* [[Icod.Wod.SalesForce.AggregateOperationBase]]
+* [[Icod.Wod.SalesForce.LoginResponse]]
+* [[Icod.Wod.IStep]]
+* [[Icod.Wod.Semaphore]]
