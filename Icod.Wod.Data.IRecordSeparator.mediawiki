@@ -1,8 +1,8 @@
 The IRecordSeparator indicates a class supports the RecordSeparator property.
 
 == Properties ==
-=== RecordSeparator ===
-A System.String specifying the record separator, or line separator, of a given text file.
+; RecordSeparator
+: A System.String specifying the record separator, or line separator, of a given text file.
 
 == See Also ==
 * [[Icod.Wod.Data.TextFileBase]]
