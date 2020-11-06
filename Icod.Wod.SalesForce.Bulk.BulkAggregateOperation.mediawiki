@@ -14,7 +14,6 @@ An array of zero or more [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]] ele
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]]
 * [[Icod.Wod.SalesForce.SFOperationBase]]
-* [[Icod.Wod.WorkOrder]]
 * [[List of SalesForce Operations]]
 * [https://developer.salesforce.com/docs/atlas.en-us.api_bulk_v2.meta/api_bulk_v2/introduction_bulk_api_2.htm]
 * [https://docs.microsoft.com/en-us/dotnet/api/system.configuration.connectionstringsettings?view=dotnet-plat-ext-3.1]
