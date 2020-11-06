@@ -5,8 +5,8 @@ The LocalFileHandler implements all operations defined in the Icod.Wod.File.File
 ** [[Icod.Wod.File.FileHandlerBase]]
 
 == Properties ==
-=== PathSeparator ===
-A System.Char reporting the path separator of the current environment.  The LocalFileHandler implementation simply reports the System.IO.Path.PathSeparator value.
+; PathSeparator
+: A System.Char reporting the path separator of the current environment.  The LocalFileHandler implementation simply reports the System.IO.Path.PathSeparator value.
 
 == See Also ==
 * [[Icod.Wod.File.FileHandlerBase]]
