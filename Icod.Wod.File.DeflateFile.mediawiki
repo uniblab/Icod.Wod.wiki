@@ -13,4 +13,5 @@ The DeflateFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]
 == See Also ==
 * [[Icod.Wod.File.BinaryCompressedFileOperationBase]]
 * [[Icod.Wod.File.GzipFile]]
+* [[List of File Operations]]
 * [https://tools.ietf.org/html/rfc1951]
