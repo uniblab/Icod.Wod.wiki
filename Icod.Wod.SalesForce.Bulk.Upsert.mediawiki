@@ -12,8 +12,8 @@ The Delete class submits a v2 Bulk Api request to the SalesForce to upsert recor
 **** [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
 
 == Properties ==
-=== ExternalIdFieldName ===
-The name of the field used as the external key.
+; ExternalIdFieldName
+: The name of the field used as the external key.
 
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.AggregateMutationOperationBase]]
