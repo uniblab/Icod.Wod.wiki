@@ -15,3 +15,4 @@ The List class implements the [[Icod.Wod.File.FileOrDirectoryListerBase]] class 
 * [[Icod.Wod.File.ListFile]]
 * [[Icod.Wod.File.ListDirectory]]
 * [[Icod.Wod.File.FileOrDirectoryListerBase]]
+* [[List of File Operations]]
