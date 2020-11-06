@@ -9,7 +9,7 @@ The specific [[Icod.Wod.IStep]] invoking the work.
 The [[Icod.Wod.Semaphore]] is a helper class which transparently supports both kernel-mode and user-mode semaphores.
 
 == See Also ==
-* [[Icod.Wod.SalesForce.AggregateOperationBase]]
+* [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]]
 * [[Icod.Wod.SalesForce.LoginResponse]]
 * [[Icod.Wod.IStep]]
 * [[Icod.Wod.Semaphore]]
