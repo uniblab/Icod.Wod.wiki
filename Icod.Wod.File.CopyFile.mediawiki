@@ -8,10 +8,7 @@ The CopyFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] a
 ***** [[Icod.Wod.File.FileDescriptor]]
 ****** [[Icod.Wod.File.IFile]]
 **** [[Icod.Wod.IStep]]
-
-== Properties ==
-; Move
-: A Boolean that indicates if the source file should be deleted after being appended to the Destintion.  If <code>true</code> then the original source file is deleted; otherwise the original source file remains.  The default value is <code>false</code>.
+** [[Icod.Wod.File.IMove]]
 
 == See Also ==
 * [[Icod.Wod.File.BinaryFileOperationBase]]
