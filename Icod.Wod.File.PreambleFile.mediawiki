@@ -15,4 +15,5 @@ The string to the head of the specified file(s).
 
 == See Also ==
 * [[Icod.Wod.File.PrefixFile]]
+* [[Icod.Wod.File.SuffixFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
