@@ -16,7 +16,8 @@ An array of zero or more [[Icod.Wod.IStep]] values, to be executed in sequence.
 
 == Methods ==
 === Run ===
-Launches the job and executes each task defined in the Steps property, in sequence.  Typically client logic would be as:<nowiki>
+Launches the job and executes each task defined in the Steps property, in sequence.  Typically client logic would be as:
+ <nowiki>
  foreach ( var step in workOrder.Steps.OfType<Icod.Wod.IStep>() ) {
    step.DoWork( workOrder );
  }
