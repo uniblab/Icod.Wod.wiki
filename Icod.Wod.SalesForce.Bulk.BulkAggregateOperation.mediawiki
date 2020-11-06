@@ -7,7 +7,7 @@ The BulkAggregateOperation class serves as a container for zero or more SalesFor
 
 == Properties ==
 ; InstanceName
-: A System.String which identifies a SalesForce credential within the app/web.config or the SFCredentials collection of [[Icod.Wod.WorkOrder.SalesForce.Credential]] values of the [[Icod.Wod.WorkOrder]], very similar to the System.Configuration.ConnectionStringSettings.Name property.
+: A System.String which identifies a SalesForce credential within the app/web.config or the SFCredentials collection of [[Icod.Wod.SalesForce.Credential]] values of the [[Icod.Wod.WorkOrder]], very similar to the System.Configuration.ConnectionStringSettings.Name property.
 ; Operations
 : An array of zero or more [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]] elements specifying the work to perform.  All specified operations are performed in parallel, and the BulkAggregateOperation does not return until all complete.
 
