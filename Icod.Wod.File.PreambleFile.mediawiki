@@ -17,3 +17,4 @@ The System.String to the head of the specified file(s).
 * [[Icod.Wod.File.PrefixFile]]
 * [[Icod.Wod.File.SuffixFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of File Operations]]
