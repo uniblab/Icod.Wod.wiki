@@ -1,6 +1,6 @@
 == List of Operations ==
 * [[Icod.Wod.Email]]
-* [[Icod.Wod.Parallel]
+* [[Icod.Wod.Parallel]]
 * [[Icod.Wod.Serial]]
 * [[Icod.Wod.Data.DbCommand]]
 * [[Icod.Wod.Data.FileExport]]
