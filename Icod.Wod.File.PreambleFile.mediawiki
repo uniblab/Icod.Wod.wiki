@@ -10,8 +10,8 @@ The PreambleFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase
 **** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== Preamble ===
-The System.String to the head of the specified file(s).
+; Preamble
+: The System.String to the head of the specified file(s).
 
 == See Also ==
 * [[Icod.Wod.File.PrefixFile]]
