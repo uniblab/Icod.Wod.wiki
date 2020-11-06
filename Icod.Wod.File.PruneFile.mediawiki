@@ -15,3 +15,4 @@ A Boolean indicating if lines should be trimmed (have leading and trailing white
 
 == See Also ==
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of File Operations]]
