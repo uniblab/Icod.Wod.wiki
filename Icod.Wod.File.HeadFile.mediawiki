@@ -19,3 +19,4 @@ The number of lines of interest.  If this value is positive, then only the first
 == See Also ==
 * [[Icod.Wod.File.TailFile]]
 * [[Icod.Wod.File.CountBinaryFileOperationBase]]
+* [[List of File Operations]]
