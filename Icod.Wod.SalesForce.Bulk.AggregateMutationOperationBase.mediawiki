@@ -11,16 +11,16 @@ The AggregateMutationOperationBase abstract class defines operations which mutat
 *** [[Icod.Wod.SalesForce.Bulk.IAggregateOperation]]
 
 == Properties ==
-=== Error ===
-An optional [[Icod.Wod.SalesForce.DbDestination]] to where Error results should be written.
-=== MissingSchemaAction ===
-A System.Data.MissingSchemaAction value which specifies how the internal System.Data.DataAdapter should behave.  The default value is <code>Passthrough</code>.
-=== MissingMappingAction ===
-A System.Data.MissingMappingAction value which specifies how the internal System.Data.DataAdapter should behave.  The default value is <code>Add</code>.
-=== Object ===
-A System.String which identifies the object (table) in the SalesForce cloud to which the operation applies.
-=== Success ===
-An optional [[Icod.Wod.SalesForce.DbDestination]] to where Success results should be written.
+; Error
+: An optional [[Icod.Wod.SalesForce.DbDestination]] to where Error results should be written.
+; MissingSchemaAction
+: A System.Data.MissingSchemaAction value which specifies how the internal System.Data.DataAdapter should behave.  The default value is <code>Passthrough</code>.
+; MissingMappingAction
+: A System.Data.MissingMappingAction value which specifies how the internal System.Data.DataAdapter should behave.  The default value is <code>Add</code>.
+; Object
+: A System.String which identifies the object (table) in the SalesForce cloud to which the operation applies.
+; Success
+: An optional [[Icod.Wod.SalesForce.DbDestination]] to where Success results should be written.
 
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.AggregateOperationBase]]
