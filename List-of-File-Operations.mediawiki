@@ -1,5 +1,5 @@
+== List of File Operations ==
 * File Operations Class Hierarchy
-
 ** [[Icod.Wod.File.FileOperationBase]] operations
 ***; [[Icod.Wod.File.DeleteFile]]
 ***: Attempts to delete the specified file(s).
@@ -79,3 +79,6 @@
 *****: Lists the contents of a Zip archive to another file, much like a directory listing.
 *****; [[Icod.Wod.File.FromZip]]
 *****: Extracts specified files from a Zip archive.
+
+== See also ==
+* [[List of Operations]]
