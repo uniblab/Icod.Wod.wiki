@@ -22,7 +22,7 @@ These are handled by the [[Icod.Wod.File.HttpFileHandler]] class.  There are man
 This is handled by the [[Icod.Wod.File.SftpFileHandler]] class.  This class uses the very reliable Renci.SshNet library for its implementation, but as a consequence the Renci.SshNet library will expose the full pathname for comparison to the RegexPattern, meaning one must write the RegexPattern expecting the file Name to be at the end of a (possibly) very long string.  If one wanted to match up files named <code>foo</code> followed by three digits followed by <code>.csv</code>, one should write their RegexPattern along the lines of <code>/foo(\d{3})\.csv$</code>.  One may not [[Icod.Wod.File.ExecuteFile]].
 
 == Unsupported File Handlers ==
-=== Uucp, Rcp ===
+=== uucp, rcp ===
 These protocols have been deprecated for quite literally decades, and therefore there is no intention to implement either protocol.  Either mount the remote host into the file system and use the local file semantics, or use the [[Icod.Wod.File.ExecuteFile]] to launch a separate process which performs the desired operation.
-=== Scp ===
+=== scp ===
 This protocol offers less functionality than Sftp and almost every host which supports Scp also supports Sftp, therefore there is no intention to implement an Scp handler.
