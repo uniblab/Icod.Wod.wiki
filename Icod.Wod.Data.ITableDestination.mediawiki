@@ -1,8 +1,8 @@
 This interface exists to define a means of writing records from zero or more tables into a database system.
 
 == Methods ==
-=== WriteRecords ===
-This void returning function writes all records from a specified [[Icod.Wod.Data.ITableSource]] into a database system.
+; WriteRecords
+: This void returning function writes all records from a specified [[Icod.Wod.Data.ITableSource]] into a database system.
 
 == See Also ==
 * [[Icod.Wod.Data.DbIODescriptorBase]]
