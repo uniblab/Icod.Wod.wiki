@@ -1,0 +1,14 @@
+The Parallel class implements the [[Icod.Wod.IStep]] interface to contain and executes zero or more other Icod.Wod.IStep implementations in parallel using the PTL.
+
+== Inheritance ==
+* Icod.Wod.Parallel
+** [[Icod.Wod.IStep]]
+
+== Properties ==
+=== Steps ===
+An array of zero or more [[Icod.Wod.IStep]] implementations.
+
+== See Also ==
+* [[Icod.Wod.IStep]]
+* [[Icod.Wod.Serial]]
+* [https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.taskfactory?view=netcore-3.1]
