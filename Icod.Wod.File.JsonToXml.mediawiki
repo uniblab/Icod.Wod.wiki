@@ -26,3 +26,4 @@ A Boolean which, if <code>true</code>, will append <code>.xml</code> to the name
 * [[Icod.Wod.File.XmlToJson]]
 * [[Icod.Wod.File.XmlTransformFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of File Operations]]
