@@ -13,7 +13,7 @@ The AppendFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]]
 ; Move
 : A Boolean that indicates if the source file should be deleted after being appended to the Destintion.  If <code>true</code> then the original source file is deleted; otherwise the original source file remains.  The default value is <code>false</code>.
 
-== See Also
+== See Also ==
 * [[Icod.Wod.File.BinaryFileOperationBase]]
 * [[Icod.Wod.File.CopyFile]]
 * [[List of File Operations]]
