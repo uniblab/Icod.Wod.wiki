@@ -10,8 +10,8 @@ The JsonToXml class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] 
 **** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== ChangeFileExtension ===
-A Boolean which, if <code>true</code>, will append <code>.json</code> to the name of the output document.  The default value is <code>true</code>.
+; ChangeFileExtension
+: A Boolean which, if <code>true</code>, will append <code>.json</code> to the name of the output document.  The default value is <code>true</code>.
 
 == See Also ==
 * [[Icod.Wod.File.JsonToXml]]
