@@ -13,7 +13,7 @@ Destination will not have a header row.
 
 == Properties ==
 ; TruncateEntryName
-: A Boolean indicating if the full pathname or only the name should be recorded in the output Destination.  If <code>true</code>, only the file name will be recorded; otherwise the file pathname will be recorded.  The default value is <code>true</code>.
+: A System.Boolean specifying, if <code>true</code>, directory information from source files should be removed during processing; otherwise the pathname remains unchanged.  The default value is <code>true</code>.
 
 == See Also ==
 * [[Icod.Wod.File.List]]
