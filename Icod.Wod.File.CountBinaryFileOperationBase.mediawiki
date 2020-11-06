@@ -10,8 +10,8 @@ The CountBinaryFileOperationBase abstract class implements the [[Icod.Wod.File.B
 **** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== Count ===
-A System.Int32 specifying the number of lines of interest.  This value may be positive or negative.  The default value is <code>0</code>.
+; Count
+: A System.Int32 specifying the number of lines of interest.  This value may be positive or negative.  The default value is <code>0</code>.
 
 == See Also ==
 * [[Icod.Wod.File.HeadFile]]
