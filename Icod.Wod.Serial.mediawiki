@@ -1,0 +1,14 @@
+The Serial class implements the [[Icod.Wod.IStep]] interface to contain and executes zero or more other Icod.Wod.IStep implementations in series.  This is typically used to insert a series of tasks within a containing [[Icod.Wod.Parallel]], but can also be used to logically group together a sequence of tasks within a [[Icod.Wod.WorkOrder]] for sake of readability and logical clarity.
+
+== Inheritance ==
+* Icod.Wod.Serial
+** [[Icod.Wod.IStep]]
+
+== Properties ==
+=== Steps ===
+An array of zero or more [[Icod.Wod.IStep]] implementations.
+
+== See Also ==
+* [[Icod.Wod.IStep]]
+* [[Icod.Wod.Parallel]]
+* [[Icod.Wod.WorkOrder]]
