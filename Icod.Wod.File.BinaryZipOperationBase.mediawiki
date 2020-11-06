@@ -8,10 +8,7 @@ Similar to the [[Icod.Wod.File.BinaryFileOperationBase]], the BinaryZipOperation
 ***** [[Icod.Wod.File.FileDescriptor]]
 ****** [[Icod.Wod.File.IFile]]
 **** [[Icod.Wod.IStep]]
-
-== Properties ==
-; Destination
-: A [[Icod.Wod.File.FileDescriptor]] instance.
+** [[Icod.Wod.File.IDestination]]
 
 == See Also ==
 * [[Icod.Wod.File.FromZip]]
