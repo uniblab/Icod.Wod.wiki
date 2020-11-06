@@ -18,4 +18,5 @@ An [[Icod.Wod.SalesForce.DbDestination]] specifying exactly into which database 
 * [[Icod.Wod.SalesForce.SFOperationBase]]
 * [[Icod.Wod.Configuration.SalesForceCredentialElement]]
 * [[Icod.Wod.SalesForce.DbDestination]]
+* [[List of SalesForce Operations]]
 * [https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_list.htm]
