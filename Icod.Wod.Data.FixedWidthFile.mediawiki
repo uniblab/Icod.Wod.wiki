@@ -12,10 +12,10 @@ The FixedWidthFile class implements the [[Icod.Wod.Data.TextFileBase]] abstract 
 *** [[Icod.Wod.Data.IRecordSeparator]]
 
 == Properties ==
-=== ConvertEmptyStringToNull ===
-A System.Boolean determining if the values comparing to System.String.Empty will be converted to <code>null</code> before further processing.  The default value is <code>true</code>.
-=== TrimValues ===
-A System.Boolean determining if the values will be trimmed of white space.  The default value is <code>true</code>.
+; ConvertEmptyStringToNull
+: A System.Boolean determining if the values comparing to System.String.Empty will be converted to <code>null</code> before further processing.  The default value is <code>true</code>.
+; TrimValues
+: A System.Boolean determining if the values will be trimmed of white space.  The default value is <code>true</code>.
 
 == See Also ==
 * [[Icod.Wod.Data.TextFileBase]]
