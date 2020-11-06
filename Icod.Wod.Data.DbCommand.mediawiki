@@ -10,3 +10,4 @@ The Command class is used to execute arbitrary database statements, programs, pr
 * [[Icod.Wod.Data.DbOperationBase]]
 * [[Icod.Wod.Data.FileImport]]
 * [[Icod.Wod.Data.FileExport]]
+* [[List of Database Operations]]
