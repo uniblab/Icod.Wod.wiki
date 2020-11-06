@@ -14,7 +14,7 @@ You can whip up a simple Xml file, called a WoD Schematic, and then use the clie
 == Does it need some sort of cloud? ==
 No.  It'll run on any computer which supports the .Net Framework 4.7.
 
-== Wow! This does more than Dell's Boomi ==
+== Wow! This does more than Dell's Boomi. ==
 Yes, I know.  It's easier to use too.
 
 
