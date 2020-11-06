@@ -1,0 +1,9 @@
+This interface marks a class capable of truncating directory information from exported filenames.
+
+== Properties ==
+; TruncateEntryName
+: A System.Boolean specifying, if <code>true</code>, directory information from source files should be removed during processing; otherwise the pathname remains unchanged.
+
+== See Also ==
+* [[Icod.Wod.File.FileOrDirectoryListerBase]]
+* [[Icod.Wod.File.ZipOperationBase]]
