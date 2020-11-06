@@ -5,26 +5,26 @@ The Email class sends email messages, with or without attachments, and formatted
 ** [[Icod.Wod.IStep]]
 
 == Properties ==
-=== To ===
-A collection of zero or more email addresses that contains the recipients for this e-mail message.
-=== Cc ===
-A collection of zero or more email addresses that contains the carbon copy (CC) recipients for this e-mail message.
-=== Bcc ===
-A collection of zero or more email addresses that contains the blind carbon copy (BCC) recipients for this e-mail message.
-=== Subject ===
-the subject line for this e-mail message
-=== BodyCodePage ===
-Specifies the encoding used for the Body content for this e-mail message.  The default value is <code>us-ascii</code>.
-=== SubjectCodePage ===
-Specifies the encoding used for the Subject content for this e-mail message.  The default value is <code>us-ascii</code>.
-=== BodyIsHtml ===
-A System.Boolean which gets or sets a value indicating whether the mail message body is in Html.
-=== SendIfEmpty ===
-A System.Boolean which governs if messages should be sent if there are no attachments and if the Body is <code>null</code> or empty.  If <code>true</code>, an email message will be sent even if there are no attachments and if there is no Body.  If <code>false</code>, the message will not be sent unless there is either at least one attachment or the Body is non-empty and not <code>null</code>.  The default value is <code>false</code>.
-=== Body ===
-The text of the message to send.  It can be Html-formatted or plain-text, as per the BodyIsHtml property.
-=== Attachments ===
-An array of zero or more [[Icod.Wod.File.FileDescriptor]] values to attach to the mail message.
+; To
+: A collection of zero or more email addresses that contains the recipients for this e-mail message.
+; Cc
+: A collection of zero or more email addresses that contains the carbon copy (CC) recipients for this e-mail message.
+; Bcc
+: A collection of zero or more email addresses that contains the blind carbon copy (BCC) recipients for this e-mail message.
+; Subject
+: The subject line for this e-mail message
+; BodyCodePage
+: Specifies the encoding used for the Body content for this e-mail message.  The default value is <code>us-ascii</code>.
+; SubjectCodePage
+: Specifies the encoding used for the Subject content for this e-mail message.  The default value is <code>us-ascii</code>.
+; BodyIsHtml
+: A System.Boolean which gets or sets a value indicating whether the mail message body is in Html.
+; SendIfEmpty
+: A System.Boolean which governs if messages should be sent if there are no attachments and if the Body is <code>null</code> or empty.  If <code>true</code>, an email message will be sent even if there are no attachments and if there is no Body.  If <code>false</code>, the message will not be sent unless there is either at least one attachment or the Body is non-empty and not <code>null</code>.  The default value is <code>false</code>.
+; Body
+: The text of the message to send.  It can be Html-formatted or plain-text, as per the BodyIsHtml property.
+; Attachments
+: An array of zero or more [[Icod.Wod.File.FileDescriptor]] values to attach to the mail message.
 
 == See Also ==
 * [[Icod.Wod.IStep]]
