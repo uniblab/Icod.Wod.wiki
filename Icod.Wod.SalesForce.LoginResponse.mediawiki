@@ -1,15 +1,16 @@
 The LoginResponse class represents the response from a login attempt to the SalesForce cloud.
 
 == Properties ==
-=== AccessToken ===
-The Access Token value to use in calls to the service end-points.
-=== InstanceUrl ===
-The base Url to use when making calls to the SalesForce cloud.  This is specific to each login, as organizations and sandboxes are all isolated.
-=== Id ===
-The Id value of the returned login response.
-=== Issued ===
-The date-time the response was generated.
-=== Signature ===
+; AccessToken
+: The Access Token value to use in calls to the service end-points.
+; InstanceUrl
+: The base Url to use when making calls to the SalesForce cloud.  This is specific to each login, as organizations and sandboxes are all isolated.
+; Id
+: The Id value of the returned login response.
+; Issued
+: The date-time the response was generated.
+; Signature
+: 
 
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.JobProcess]]
