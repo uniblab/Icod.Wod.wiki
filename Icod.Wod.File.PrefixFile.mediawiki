@@ -1,4 +1,4 @@
-The PrefixFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to begin each line (or record) of the specified text file(s) with a specific string.  If RecordSeparator is null or empty, the Prefix value is prepended to the head of the file only one time; otherwise the Prefix value is prepended to start of each record within the file, as defined by the RecordSeparator value.  A null or empty RecordSeparator value gives identical behaviour to the [[Icod.Wod.File.PreambleFile]] operation.
+The PrefixFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]] abstract class, containing logic to begin each line (or record) of the specified text file(s) with a specific string.  If RecordSeparator is null or empty, the Prefix value is prepended to the head of the file only one time; otherwise the Prefix value is prepended to start of each record within the file, as defined by the RecordSeparator value.
 
 == Inheritance ==
 * Icod.Wod.File.PrefixFile
