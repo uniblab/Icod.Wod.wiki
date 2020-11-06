@@ -28,6 +28,8 @@ An array of zero or more [[Icod.Wod.File.FileDescriptor]] values to attach to th
 
 == See Also ==
 * [[Icod.Wod.IStep]]
+* [[Icod.Wod.File.FileDescriptor]]
+* [[System.Net.Mail.MailAddressCollection]]
 * [[List of Operations]]
 * [https://docs.microsoft.com/en-us/dotnet/framework/configure-apps/file-schema/network/mailsettings-element-network-settings]
 
