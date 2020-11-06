@@ -10,6 +10,7 @@ Destination will not have a header row.
 ***** [[Icod.Wod.File.FileDescriptor]]
 ****** [[Icod.Wod.File.IFile]]
 **** [[Icod.Wod.IStep]]
+** [[Icod.Wod.File.ITruncateEntryName]]
 
 == Properties ==
 ; TruncateEntryName
