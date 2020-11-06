@@ -17,3 +17,4 @@ The System.String to suffix each line (or record) of the specified file(s).
 * [[Icod.Wod.File.PrefixFile]]
 * [[Icod.Wod.File.PreambleFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of Operations]]
