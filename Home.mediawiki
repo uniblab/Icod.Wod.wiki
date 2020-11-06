@@ -1,6 +1,6 @@
 Welcome to the wiki for the Icod Work on Demand Framework, Icod.Wod!
 
-## Major Topics
+== Major Topics ==
 * [[List of Operations]]
 ** [[List of Database Operations]]
 ** [[List of File Operations]]
