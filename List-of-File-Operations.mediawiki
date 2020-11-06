@@ -22,6 +22,8 @@
 ****: Attempts to copy the specified file(s) from one location to another.
 ****; [[Icod.Wod.File.JsonToXml]]
 ****: Converts a Json file to an Xml file.
+****; [[Icod.Wod.File.PreambleFile]]
+****: Prepends a file with specified text.
 ****; [[Icod.Wod.File.PrefixFile]]
 ****: Prepends each line (or record) with specified text.
 ****; [[Icod.Wod.File.PruneFile]]
