@@ -17,3 +17,4 @@ A Boolean which, if <code>true</code>, will append <code>.json</code> to the nam
 * [[Icod.Wod.File.JsonToXml]]
 * [[Icod.Wod.File.XmlTransformFile]]
 * [[Icod.Wod.File.BinaryFileOperationBase]]
+* [[List of Operations]]
