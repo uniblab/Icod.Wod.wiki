@@ -5,8 +5,8 @@ The LiteralColumn class is used to specify a constant column in [[Icod.Wod.Data.
 ** [[Icod.Wod.Data.ColumnBase]]
 
 == Properties ==
-=== Value ===
-A System.String value all rows should have for this column.  The default value is <code>null</code>.
+; Value
+: A System.String value all rows should have for this column.  The default value is <code>null</code>.
 
 == See Also ==
 * [[Icod.Wod.Data.ColumnBase]]
