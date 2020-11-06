@@ -5,12 +5,12 @@ The Semaphore class is a helper class which contains either a global kernel-mode
 ** System.IDisposable
 
 == Methods ==
-=== Dispose ===
-Ensures the privately allocated semaphore resources are properly disposed.
-=== Release ===
-Releases the underlying Semaphore object just one time.
-=== Wait ===
-Blocks the invoking thread indefinitely, or for a specific value measured in milliseconds, or for a specific System.TimeSpan value, depending on which override is invoked.
+; Dispose
+: Ensures the privately allocated semaphore resources are properly disposed.
+; Release
+: Releases the underlying Semaphore object just one time.
+; Wait
+: Blocks the invoking thread indefinitely, or for a specific value measured in milliseconds, or for a specific System.TimeSpan value, depending on which override is invoked.
 
 == See Also ==
 * [[Icod.Wod.SalesForce.Bulk.JobProcess]]
