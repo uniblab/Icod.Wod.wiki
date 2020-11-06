@@ -11,7 +11,7 @@ The PrefixFile class implements of the [[Icod.Wod.File.BinaryFileOperationBase]]
 
 == Properties ==
 === Prefix ===
-The string to prefix each line (or record) of the specified file(s).
+The System.String to prefix each line (or record) of the specified file(s).
 
 == See Also ==
 * [[Icod.Wod.File.SuffixFile]]
